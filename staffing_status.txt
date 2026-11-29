@@ -1,5 +1,5 @@
 Staffing job feed
-Published UTC: 2026-11-29T10:00:17.229042+00:00
+Published UTC: 2026-11-29T10:45:09.984716+00:00
 Repository: https://github.com/slimfrmdafo/staffing-job-feed
 Feed: https://raw.githubusercontent.com/slimfrmdafo/staffing-job-feed/feed/staffing_jobs.csv
 Rows are replaced only after a complete successful newer snapshot for that firm.
@@ -56,7 +56,10 @@ Collabera: listings=10 contracts=8 runners=cloud snapshot_runner=cloud last_succ
   mac: FAILED at 2026-11-25T20:59:03.713375+00:00 Collabera incomplete search count
 Mindlance: listings=0 contracts=0 runners=cloud+mac snapshot_runner=none last_success=never
   cloud: FAILED at 2026-11-29T09:55:21.835017+00:00 3/94 detail pages failed: Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=22991753&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=20581610&SearchString=&StatesString=
-  mac: FAILED at 2026-11-29T07:07:53.198525+00:00 Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=
+  mac: FAILED at 2026-11-29T10:45:05.947196+00:00 Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=29592829&SearchString=&StatesString=", waiting until "domcontentloaded"
+
 Motion Recruitment: listings=9 contracts=7 runners=cloud snapshot_runner=cloud last_success=2026-11-29T09:55:32.344598+00:00
   cloud: OK at 2026-11-29T09:55:32.344598+00:00 {'candidates': 89, 'details_read': 89, 'kept': 9, 'enumerated': 742}
   mac: OK at 2026-11-25T08:56:48.352706+00:00 {'candidates': 90, 'details_read': 90, 'kept': 9, 'enumerated': 771}
@@ -66,7 +69,6 @@ METADATA posted_contacts=53 named_clients=0 required_certifications=7
 Blank optional fields mean the posting did not supply a usable explicit value. Posted contacts can be individuals or recruitment teams.
 
 Recent unattended runs:
-{"completed_at": "2026-11-29T04:58:47.207504+00:00", "firms_attempted": 19, "firms_failed": 1, "firms_succeeded": 18, "id": "46226602953", "route": "cloud", "started_at": "2026-11-29T04:51:32.499283+00:00", "timer_fired_at": "2026-11-29T04:51:20.252210+00:00", "timer_run_id": "46222206921", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-29T05:00:20.753787+00:00", "firms_attempted": 1, "firms_failed": 1, "firms_succeeded": 0, "id": "8414bcbb-3b4e-4743-aee1-e84e908a1368", "route": "mac", "started_at": "2026-11-29T04:56:08.342451+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-11-29T06:01:19.891103+00:00", "firms_attempted": 19, "firms_failed": 1, "firms_succeeded": 18, "id": "46230936581", "route": "cloud", "started_at": "2026-11-29T05:51:39.730177+00:00", "timer_fired_at": "2026-11-29T05:51:30.177141+00:00", "timer_run_id": "46226601633", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-29T07:01:56.110327+00:00", "firms_attempted": 19, "firms_failed": 1, "firms_succeeded": 18, "id": "46235377804", "route": "cloud", "started_at": "2026-11-29T06:51:51.126280+00:00", "timer_fired_at": "2026-11-29T06:51:39.695084+00:00", "timer_run_id": "46230935187", "trigger": "cloud_clock"}
@@ -74,3 +76,4 @@ Recent unattended runs:
 {"completed_at": "2026-11-29T08:00:05.400321+00:00", "firms_attempted": 19, "firms_failed": 1, "firms_succeeded": 18, "id": "46239922073", "route": "cloud", "started_at": "2026-11-29T07:52:01.103169+00:00", "timer_fired_at": "2026-11-29T07:51:49.358929+00:00", "timer_run_id": "46235376678", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-29T09:03:39.935621+00:00", "firms_attempted": 19, "firms_failed": 1, "firms_succeeded": 18, "id": "46244620170", "route": "cloud", "started_at": "2026-11-29T08:52:09.128914+00:00", "timer_fired_at": "2026-11-29T08:51:59.126025+00:00", "timer_run_id": "46239920561", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-29T10:00:16.178882+00:00", "firms_attempted": 19, "firms_failed": 1, "firms_succeeded": 18, "id": "46249503314", "route": "cloud", "started_at": "2026-11-29T09:52:21.531100+00:00", "timer_fired_at": "2026-11-29T09:52:09.470801+00:00", "timer_run_id": "46244618674", "trigger": "cloud_clock"}
+{"completed_at": "2026-11-29T10:45:05.958195+00:00", "firms_attempted": 1, "firms_failed": 1, "firms_succeeded": 0, "id": "35f0fc4c-c1e3-4d50-8769-22fc0fc744f0", "route": "mac", "started_at": "2026-11-29T08:35:51.103414+00:00", "trigger": "mac_launchd"}
