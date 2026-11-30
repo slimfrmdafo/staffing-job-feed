@@ -3069,22 +3069,10 @@
         "mac": {
           "firm": "Hendrick Automotive Group",
           "route": "mac",
-          "started_at": "2026-11-30T18:47:00.050795+00:00",
-          "completed_at": "2026-11-30T18:47:19.382219+00:00",
-          "ok": true,
-          "info": {
-            "enumerated": 384,
-            "enumerated_raw": 384,
-            "advertised": 384,
-            "location_partitions": 0,
-            "partition_advertised_counts": [],
-            "unpublished_index_ids": [],
-            "details_read": 0,
-            "closed_during_pull": 0,
-            "kept": 0,
-            "method": "ordinary browser + first-party full posting endpoint",
-            "scope_facets": {}
-          }
+          "started_at": "2026-11-30T20:47:48.392041+00:00",
+          "completed_at": "2026-11-30T20:48:07.497589+00:00",
+          "ok": false,
+          "error": "CollectionError: Workday search ID/path missing: {'bulletFields': ['R-81925', ',']}"
         }
       },
       "snapshot_at": "2026-11-30T19:32:18.956004+00:00",
@@ -4138,8 +4126,8 @@
         "mac": {
           "firm": "Pepsi Bottling Ventures",
           "route": "mac",
-          "started_at": "2026-11-30T19:47:31.085031+00:00",
-          "completed_at": "2026-11-30T19:47:37.373604+00:00",
+          "started_at": "2026-11-30T20:47:48.392745+00:00",
+          "completed_at": "2026-11-30T20:47:55.222263+00:00",
           "ok": false,
           "error": "CollectionError: Workday site configuration missing"
         }
@@ -4518,16 +4506,6 @@
     }
   },
   "runs": [
-    {
-      "id": "45319036372",
-      "route": "cloud",
-      "started_at": "2026-11-24T03:23:10.498205+00:00",
-      "completed_at": "2026-11-24T03:29:32.964853+00:00",
-      "trigger": "workflow_dispatch",
-      "firms_attempted": 39,
-      "firms_succeeded": 39,
-      "firms_failed": 0
-    },
     {
       "id": "45319446947",
       "route": "cloud",
@@ -7239,7 +7217,17 @@
       "firms_failed": 2,
       "timer_run_id": "46495838761",
       "timer_fired_at": "2026-11-30T20:30:04.354212+00:00"
+    },
+    {
+      "id": "14bcc6d4-77d7-4408-bd99-f171150e2cf1",
+      "route": "mac",
+      "started_at": "2026-11-30T20:47:46.342237+00:00",
+      "completed_at": "2026-11-30T20:48:07.501476+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 2,
+      "firms_succeeded": 0,
+      "firms_failed": 2
     }
   ],
-  "published_at": "2026-11-30T20:36:12.884784+00:00"
+  "published_at": "2026-11-30T20:48:09.076407+00:00"
 }
