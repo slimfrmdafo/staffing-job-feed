@@ -1,5 +1,5 @@
 Employer job feed
-Published UTC: 2026-11-30T15:34:45.652681+00:00
+Published UTC: 2026-11-30T15:54:54.914617+00:00
 Repository: https://github.com/slimfrmdafo/staffing-job-feed
 Feed: https://raw.githubusercontent.com/slimfrmdafo/staffing-job-feed/feed/employer_jobs.csv
 Priority employers are attempted on every cloud run. Mac retries only employers whose latest cloud attempt failed.
@@ -49,7 +49,7 @@ Carrier Global: listings=5 runners=cloud snapshot_runner=cloud last_success=2026
   mac (historical; newer cloud pull recovered): OK at 2026-11-24T16:21:46.916697+00:00 {'enumerated': 398, 'enumerated_raw': 398, 'advertised': 398, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 21, 'closed_during_pull': 0, 'kept': 5, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'location_Country': ['bc33aa3152ec42d4995f4791a106ed09']}}
 Hendrick Automotive Group: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-11-30T13:30:57.921659+00:00
   cloud: FAILED at 2026-11-30T15:31:34.410831+00:00 CollectionError: Workday search ID/path missing: {'bulletFields': ['R-83963', ',']}
-  mac: OK at 2026-11-24T13:19:21.510649+00:00 {'enumerated': 397, 'enumerated_raw': 397, 'advertised': 397, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 0, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
+  mac: FAILED at 2026-11-30T15:54:53.754032+00:00 CollectionError: Workday search ID/path missing: {'bulletFields': ['R-84477', ',']}
 American Tire Distributors: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-11-30T15:31:47.457867+00:00
   cloud: OK at 2026-11-30T15:31:47.457867+00:00 {'enumerated': 203, 'enumerated_raw': 203, 'advertised': 203, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 3, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
 Movement Mortgage: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-11-30T15:31:50.107701+00:00
@@ -106,7 +106,6 @@ TOTAL listings=128 posted_contacts=2
 Unknown optional fields remain empty. All included listings use full posting details.
 
 Recent run receipts:
-{"completed_at": "2026-11-30T06:32:11.815274+00:00", "firms_attempted": 39, "firms_failed": 0, "firms_succeeded": 39, "id": "46366421287", "route": "cloud", "started_at": "2026-11-30T06:27:40.041313+00:00", "timer_fired_at": "2026-11-30T06:27:11.004784+00:00", "timer_run_id": "46359655143", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T07:32:30.744071+00:00", "firms_attempted": 39, "firms_failed": 0, "firms_succeeded": 39, "id": "46373853925", "route": "cloud", "started_at": "2026-11-30T07:27:53.045122+00:00", "timer_fired_at": "2026-11-30T07:27:24.341675+00:00", "timer_run_id": "46366418886", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T08:32:40.530611+00:00", "firms_attempted": 39, "firms_failed": 0, "firms_succeeded": 39, "id": "46381876320", "route": "cloud", "started_at": "2026-11-30T08:28:05.738182+00:00", "timer_fired_at": "2026-11-30T08:27:34.928690+00:00", "timer_run_id": "46373851554", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T09:32:54.496661+00:00", "firms_attempted": 39, "firms_failed": 0, "firms_succeeded": 39, "id": "46390742393", "route": "cloud", "started_at": "2026-11-30T09:28:19.174370+00:00", "timer_fired_at": "2026-11-30T09:27:47.807934+00:00", "timer_run_id": "46381873520", "trigger": "cloud_clock"}
@@ -116,3 +115,4 @@ Recent run receipts:
 {"completed_at": "2026-11-30T13:34:11.113063+00:00", "firms_attempted": 39, "firms_failed": 2, "firms_succeeded": 37, "id": "46428773116", "route": "cloud", "started_at": "2026-11-30T13:29:07.964901+00:00", "timer_fired_at": "2026-11-30T13:28:33.794216+00:00", "timer_run_id": "46418965552", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T14:34:45.849860+00:00", "firms_attempted": 39, "firms_failed": 1, "firms_succeeded": 38, "id": "46439395623", "route": "cloud", "started_at": "2026-11-30T14:29:15.792321+00:00", "timer_fired_at": "2026-11-30T14:28:44.623792+00:00", "timer_run_id": "46428769356", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T15:34:44.496058+00:00", "firms_attempted": 39, "firms_failed": 1, "firms_succeeded": 38, "id": "46450817339", "route": "cloud", "started_at": "2026-11-30T15:29:27.200981+00:00", "timer_fired_at": "2026-11-30T15:28:55.413083+00:00", "timer_run_id": "46439391970", "trigger": "cloud_clock"}
+{"completed_at": "2026-11-30T15:54:53.755768+00:00", "firms_attempted": 1, "firms_failed": 1, "firms_succeeded": 0, "id": "084ad735-1d74-44fd-bc84-a7149d1050f9", "route": "mac", "started_at": "2026-11-30T15:54:43.307117+00:00", "trigger": "mac_launchd"}
