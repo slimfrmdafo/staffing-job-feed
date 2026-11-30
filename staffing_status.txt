@@ -1,5 +1,5 @@
 Staffing job feed
-Published UTC: 2026-11-30T20:11:53.133489+00:00
+Published UTC: 2026-11-30T21:02:57.809229+00:00
 Repository: https://github.com/slimfrmdafo/staffing-job-feed
 Feed: https://raw.githubusercontent.com/slimfrmdafo/staffing-job-feed/feed/staffing_jobs.csv
 Rows are replaced only after a complete successful newer snapshot for that firm.
@@ -37,9 +37,9 @@ Brooksource: listings=6 contracts=6 runners=cloud snapshot_runner=cloud last_suc
 Genesis10: listings=33 contracts=31 runners=cloud snapshot_runner=cloud last_success=2026-11-30T20:00:35.752358+00:00
   cloud: OK at 2026-11-30T20:00:35.752358+00:00 {'candidates': 40, 'details_read': 40, 'kept': 33, 'enumerated': 569}
   mac: OK at 2026-11-24T16:56:14.919772+00:00 {'candidates': 44, 'details_read': 44, 'kept': 35, 'enumerated': 563}
-Experis/Manpower: listings=52 contracts=51 runners=cloud+mac snapshot_runner=cloud last_success=2026-11-30T18:02:54.795726+00:00
+Experis/Manpower: listings=52 contracts=51 runners=cloud+mac snapshot_runner=mac last_success=2026-11-30T20:58:14.286757+00:00
   cloud: FAILED at 2026-11-30T20:11:51.292610+00:00 19/305 detail pages failed: 500 Server Error: Internal Server Error for url: https://www.experis.com/en/job/392341/retail-install-project-manager; 500 Server Error: Internal Server Error for url: https://www.experis.com/en/job/417506/senior-project-manager-aladdin-platform; 500 Server Error: Internal Server Error for url: https://www.experis.com/en/job/418690/ach-technical-business-analyst-payments-business-analyst
-  mac: FAILED at 2026-11-30T20:04:24.084208+00:00 6/305 detail pages failed: 500 Server Error: Internal Server Error for url: https://www.experis.com/en/job/418894/creative-project-manager; 500 Server Error: Internal Server Error for url: https://www.experis.com/en/job/415359/senior-technical-project-manager; 500 Server Error: Internal Server Error for url: https://www.experis.com/en/job/412667/it-business-analyst
+  mac: OK at 2026-11-30T20:58:14.286757+00:00 {'candidates': 304, 'details_read': 304, 'kept': 52, 'enumerated': 2335, 'enumerated_raw': 2335, 'advertised': 2335}
 Addison Group: listings=1 contracts=1 runners=cloud snapshot_runner=cloud last_success=2026-11-30T20:01:48.993803+00:00
   cloud: OK at 2026-11-30T20:01:48.993803+00:00 {'enumerated': 659, 'details_read': 40, 'kept': 1, 'browser_used': False}
   mac: OK at 2026-11-27T19:27:36.776157+00:00 {'enumerated': 669, 'details_read': 41, 'kept': 1, 'browser_used': False}
@@ -53,10 +53,10 @@ Signature Consultants: listings=3 contracts=2 runners=cloud snapshot_runner=clou
   mac: OK at 2026-11-24T00:47:08.888932+00:00 {'candidates': 22, 'details_read': 22, 'kept': 2, 'enumerated': 274}
 Collabera: listings=9 contracts=8 runners=cloud+mac snapshot_runner=mac last_success=2026-11-30T17:01:22.927042+00:00
   cloud: FAILED at 2026-11-30T20:03:34.316502+00:00 Collabera incomplete search count
-  mac: FAILED at 2026-11-30T19:58:42.756997+00:00 Collabera incomplete search count
+  mac: FAILED at 2026-11-30T20:59:14.549237+00:00 Collabera incomplete search count
 Mindlance: listings=0 contracts=0 runners=cloud+mac snapshot_runner=none last_success=never
   cloud: FAILED at 2026-11-30T20:02:09.164576+00:00 3/97 detail pages failed: Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=22991753&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=20581610&SearchString=&StatesString=
-  mac: FAILED at 2026-11-30T20:03:08.958742+00:00 Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=
+  mac: FAILED at 2026-11-30T21:02:56.044682+00:00 Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=
 Motion Recruitment: listings=9 contracts=7 runners=cloud snapshot_runner=cloud last_success=2026-11-30T20:02:30.678403+00:00
   cloud: OK at 2026-11-30T20:02:30.678403+00:00 {'candidates': 91, 'details_read': 91, 'kept': 9, 'enumerated': 734}
   mac: OK at 2026-11-25T08:56:48.352706+00:00 {'candidates': 90, 'details_read': 90, 'kept': 9, 'enumerated': 771}
@@ -66,7 +66,6 @@ METADATA posted_contacts=51 named_clients=0 required_certifications=7
 Blank optional fields mean the posting did not supply a usable explicit value. Posted contacts can be individuals or recruitment teams.
 
 Recent unattended runs:
-{"completed_at": "2026-11-30T17:02:52.898903+00:00", "firms_attempted": 2, "firms_failed": 1, "firms_succeeded": 1, "id": "fe36b284-e575-4171-8c07-577b5031338b", "route": "mac", "started_at": "2026-11-30T16:56:07.281618+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-11-30T17:04:17.924202+00:00", "firms_attempted": 19, "firms_failed": 3, "firms_succeeded": 16, "id": "46467917479", "route": "cloud", "started_at": "2026-11-30T16:58:20.735671+00:00", "timer_fired_at": "2026-11-30T16:58:00.434349+00:00", "timer_run_id": "46456329660", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T18:01:50.469868+00:00", "firms_attempted": 3, "firms_failed": 2, "firms_succeeded": 1, "id": "aa8f0875-33ea-4270-85ce-2d87234f7dcf", "route": "mac", "started_at": "2026-11-30T17:56:07.356782+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-11-30T18:04:03.509829+00:00", "firms_attempted": 19, "firms_failed": 3, "firms_succeeded": 16, "id": "46479143680", "route": "cloud", "started_at": "2026-11-30T17:58:31.373481+00:00", "timer_fired_at": "2026-11-30T17:58:11.841512+00:00", "timer_run_id": "46467912746", "trigger": "cloud_clock"}
@@ -74,3 +73,4 @@ Recent unattended runs:
 {"completed_at": "2026-11-30T19:08:04.956989+00:00", "firms_attempted": 19, "firms_failed": 3, "firms_succeeded": 16, "id": "46490106304", "route": "cloud", "started_at": "2026-11-30T18:58:33.739202+00:00", "timer_fired_at": "2026-11-30T18:58:23.480672+00:00", "timer_run_id": "46479139341", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T20:04:24.092556+00:00", "firms_attempted": 3, "firms_failed": 3, "firms_succeeded": 0, "id": "d39f78ee-8f4e-4391-b7c1-525edfd0eb44", "route": "mac", "started_at": "2026-11-30T19:56:07.477452+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-11-30T20:11:51.308077+00:00", "firms_attempted": 19, "firms_failed": 3, "firms_succeeded": 16, "id": "46501055776", "route": "cloud", "started_at": "2026-11-30T19:58:49.618898+00:00", "timer_fired_at": "2026-11-30T19:58:35.850628+00:00", "timer_run_id": "46490102264", "trigger": "cloud_clock"}
+{"completed_at": "2026-11-30T21:02:56.059175+00:00", "firms_attempted": 3, "firms_failed": 2, "firms_succeeded": 1, "id": "f4312902-e88a-48cc-924c-ce1e9de47133", "route": "mac", "started_at": "2026-11-30T20:56:08.608071+00:00", "trigger": "mac_launchd"}
