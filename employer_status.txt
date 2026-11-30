@@ -1,14 +1,14 @@
 Employer job feed
-Published UTC: 2026-11-30T16:35:18.491722+00:00
+Published UTC: 2026-11-30T17:15:53.534568+00:00
 Repository: https://github.com/slimfrmdafo/staffing-job-feed
 Feed: https://raw.githubusercontent.com/slimfrmdafo/staffing-job-feed/feed/employer_jobs.csv
 Priority employers are attempted on every cloud run. Mac retries only employers whose latest cloud attempt failed.
 Only a complete successful newer pull replaces its own employer snapshot. Failures retain prior rows.
 Employer and staffing files have separate state; publications preserve both feeds.
 
-Bank of America: listings=23 runners=cloud+mac snapshot_runner=cloud last_success=2026-11-30T15:30:28.767345+00:00
+Bank of America: listings=24 runners=cloud+mac snapshot_runner=mac last_success=2026-11-30T17:15:52.207323+00:00
   cloud: FAILED at 2026-11-30T16:30:23.840731+00:00 CollectionError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/jobssearchservlet?start=0&rows=100&search=getAllJobs
-  mac: OK at 2026-11-26T00:56:14.737422+00:00 {'enumerated': 2099, 'enumerated_raw': 2099, 'advertised': 2099, 'details_read': 143, 'kept': 24, 'method': 'employer search service + canonical full detail pages'}
+  mac: OK at 2026-11-30T17:15:52.207323+00:00 {'enumerated': 2061, 'enumerated_raw': 2061, 'advertised': 2061, 'details_read': 141, 'kept': 24, 'method': 'employer search service + canonical full detail pages'}
 Wells Fargo: listings=6 runners=cloud snapshot_runner=cloud last_success=2026-11-30T16:31:14.980219+00:00
   cloud: OK at 2026-11-30T16:31:14.980219+00:00 {'enumerated': 917, 'enumerated_raw': 917, 'advertised': 917, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 7, 'closed_during_pull': 0, 'kept': 6, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'locationCountry': ['bc33aa3152ec42d4995f4791a106ed09']}}
   mac (historical; newer cloud pull recovered): OK at 2026-11-24T05:16:56.729187+00:00 {'enumerated': 1322, 'enumerated_raw': 1322, 'advertised': 1322, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 23, 'closed_during_pull': 0, 'kept': 16, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'locationCountry': ['bc33aa3152ec42d4995f4791a106ed09']}}
@@ -44,12 +44,12 @@ Premier: listings=2 runners=cloud snapshot_runner=cloud last_success=2026-11-30T
   cloud: OK at 2026-11-30T16:31:59.253654+00:00 {'enumerated': 43, 'enumerated_raw': 43, 'advertised': 43, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 2, 'closed_during_pull': 0, 'kept': 2, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
 RXO: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-11-30T16:32:08.292566+00:00
   cloud: OK at 2026-11-30T16:32:08.292566+00:00 {'enumerated': 317, 'enumerated_raw': 317, 'advertised': 317, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 8, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'locationCountry': ['bc33aa3152ec42d4995f4791a106ed09']}}
-Carrier Global: listings=5 runners=cloud+mac snapshot_runner=cloud last_success=2026-11-30T15:31:46.157251+00:00
+Carrier Global: listings=5 runners=cloud+mac snapshot_runner=mac last_success=2026-11-30T17:15:18.903386+00:00
   cloud: FAILED at 2026-11-30T16:32:19.992790+00:00 CollectionError: Browser search HTTP 403: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Associate-Project-Manager--Richmond--VA-area_30222718
-  mac: OK at 2026-11-24T16:21:46.916697+00:00 {'enumerated': 398, 'enumerated_raw': 398, 'advertised': 398, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 21, 'closed_during_pull': 0, 'kept': 5, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'location_Country': ['bc33aa3152ec42d4995f4791a106ed09']}}
+  mac: OK at 2026-11-30T17:15:18.903386+00:00 {'enumerated': 373, 'enumerated_raw': 373, 'advertised': 373, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 19, 'closed_during_pull': 0, 'kept': 5, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'location_Country': ['bc33aa3152ec42d4995f4791a106ed09']}}
 Hendrick Automotive Group: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-11-30T13:30:57.921659+00:00
   cloud: FAILED at 2026-11-30T16:32:12.653830+00:00 CollectionError: Workday search ID/path missing: {'bulletFields': ['R-84477', ',']}
-  mac: FAILED at 2026-11-30T15:54:53.754032+00:00 CollectionError: Workday search ID/path missing: {'bulletFields': ['R-84477', ',']}
+  mac: FAILED at 2026-11-30T17:14:59.450787+00:00 CollectionError: Workday search ID/path missing: {'bulletFields': ['R-83136', ',']}
 American Tire Distributors: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-11-30T16:32:22.316493+00:00
   cloud: OK at 2026-11-30T16:32:22.316493+00:00 {'enumerated': 205, 'enumerated_raw': 205, 'advertised': 205, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 3, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
 Movement Mortgage: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-11-30T16:32:23.046843+00:00
@@ -102,11 +102,10 @@ Honeywell: listings=9 runners=cloud snapshot_runner=cloud last_success=2026-11-3
   cloud: OK at 2026-11-30T16:35:17.326766+00:00 {'enumerated': 1335, 'enumerated_raw': 1335, 'advertised': 1335, 'details_read': 56, 'kept': 9, 'method': 'employer Oracle search + full requisition detail resource'}
   mac (historical; newer cloud pull recovered): OK at 2026-11-24T03:15:17.915507+00:00 {'enumerated': 1339, 'enumerated_raw': 1339, 'advertised': 1339, 'details_read': 64, 'kept': 11, 'method': 'employer Oracle search + full requisition detail resource'}
 
-TOTAL listings=131 posted_contacts=2
+TOTAL listings=132 posted_contacts=2
 Unknown optional fields remain empty. All included listings use full posting details.
 
 Recent run receipts:
-{"completed_at": "2026-11-30T08:32:40.530611+00:00", "firms_attempted": 39, "firms_failed": 0, "firms_succeeded": 39, "id": "46381876320", "route": "cloud", "started_at": "2026-11-30T08:28:05.738182+00:00", "timer_fired_at": "2026-11-30T08:27:34.928690+00:00", "timer_run_id": "46373851554", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T09:32:54.496661+00:00", "firms_attempted": 39, "firms_failed": 0, "firms_succeeded": 39, "id": "46390742393", "route": "cloud", "started_at": "2026-11-30T09:28:19.174370+00:00", "timer_fired_at": "2026-11-30T09:27:47.807934+00:00", "timer_run_id": "46381873520", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T10:33:18.490735+00:00", "firms_attempted": 39, "firms_failed": 0, "firms_succeeded": 39, "id": "46400262597", "route": "cloud", "started_at": "2026-11-30T10:28:34.591524+00:00", "timer_fired_at": "2026-11-30T10:28:01.671415+00:00", "timer_run_id": "46390739071", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T11:33:21.441548+00:00", "firms_attempted": 39, "firms_failed": 1, "firms_succeeded": 38, "id": "46409618863", "route": "cloud", "started_at": "2026-11-30T11:28:39.482279+00:00", "timer_fired_at": "2026-11-30T11:28:12.048493+00:00", "timer_run_id": "46400259493", "trigger": "cloud_clock"}
@@ -116,3 +115,4 @@ Recent run receipts:
 {"completed_at": "2026-11-30T15:34:44.496058+00:00", "firms_attempted": 39, "firms_failed": 1, "firms_succeeded": 38, "id": "46450817339", "route": "cloud", "started_at": "2026-11-30T15:29:27.200981+00:00", "timer_fired_at": "2026-11-30T15:28:55.413083+00:00", "timer_run_id": "46439391970", "trigger": "cloud_clock"}
 {"completed_at": "2026-11-30T15:54:53.755768+00:00", "firms_attempted": 1, "firms_failed": 1, "firms_succeeded": 0, "id": "084ad735-1d74-44fd-bc84-a7149d1050f9", "route": "mac", "started_at": "2026-11-30T15:54:43.307117+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-11-30T16:35:17.330524+00:00", "firms_attempted": 39, "firms_failed": 3, "firms_succeeded": 36, "id": "46462437332", "route": "cloud", "started_at": "2026-11-30T16:30:16.309864+00:00", "timer_fired_at": "2026-11-30T16:29:13.419776+00:00", "timer_run_id": "46450812405", "trigger": "cloud_clock"}
+{"completed_at": "2026-11-30T17:15:52.215464+00:00", "firms_attempted": 3, "firms_failed": 1, "firms_succeeded": 2, "id": "7b6eb402-820d-4e22-92b0-3e0de468270b", "route": "mac", "started_at": "2026-11-30T17:14:42.960542+00:00", "trigger": "mac_launchd"}
