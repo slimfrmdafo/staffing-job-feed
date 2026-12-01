@@ -5885,17 +5885,22 @@
           "completed_at": "2026-12-01T06:01:13.247842+00:00"
         },
         "mac": {
-          "ok": false,
-          "error": "1/13 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006450015/Senior-Project-Manager",
+          "ok": true,
+          "info": {
+            "candidates": 14,
+            "details_read": 14,
+            "kept": 0,
+            "enumerated": 7120
+          },
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-01T05:56:10.986928+00:00",
-          "completed_at": "2026-12-01T05:56:23.116176+00:00"
+          "started_at": "2026-12-01T06:56:09.998138+00:00",
+          "completed_at": "2026-12-01T06:56:21.225628+00:00"
         }
       },
-      "snapshot_at": "2026-11-30T23:59:54.259867+00:00",
-      "completed_at": "2026-12-01T00:00:01.745026+00:00",
-      "snapshot_route": "cloud"
+      "snapshot_at": "2026-12-01T06:56:09.998138+00:00",
+      "completed_at": "2026-12-01T06:56:21.225628+00:00",
+      "snapshot_route": "mac"
     },
     "Beacon Hill": {
       "rows": [],
@@ -9181,11 +9186,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "13/292 detail pages failed: 500 Server Error: Internal Server Error for url: https://www.experis.com/en/job/418866/data-governance-analyst-; 500 Server Error: Internal Server Error for url: https://www.experis.com/en/job/419405/business-execution-consultant-2-contingent; 500 Server Error: Internal Server Error for url: https://www.experis.com/en/job/413457/application-support-specialist-compliance-technology-sas-viya-aml-",
+          "error": "500 Server Error: Internal Server Error for url: https://www.experis.com/api/services/Jobs/searchjobs",
           "firm": "Experis/Manpower",
           "route": "mac",
-          "started_at": "2026-12-01T05:56:10.987984+00:00",
-          "completed_at": "2026-12-01T06:03:26.332562+00:00"
+          "started_at": "2026-12-01T06:56:10.000112+00:00",
+          "completed_at": "2026-12-01T06:57:25.241534+00:00"
         }
       },
       "snapshot_at": "2026-11-30T21:00:25.849021+00:00",
@@ -9288,8 +9293,8 @@
           "error": "Vaco pagination repeated",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-01T05:56:10.990529+00:00",
-          "completed_at": "2026-12-01T05:56:13.520275+00:00"
+          "started_at": "2026-12-01T06:56:10.001576+00:00",
+          "completed_at": "2026-12-01T06:56:12.231383+00:00"
         }
       },
       "snapshot_at": "2026-12-01T02:08:23.717976+00:00",
@@ -9684,8 +9689,8 @@
           "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-01T05:56:10.993116+00:00",
-          "completed_at": "2026-12-01T06:02:52.433035+00:00"
+          "started_at": "2026-12-01T06:56:10.002486+00:00",
+          "completed_at": "2026-12-01T07:03:13.972804+00:00"
         }
       }
     },
@@ -9924,18 +9929,6 @@
     }
   },
   "runs": [
-    {
-      "id": "45586684114",
-      "route": "cloud",
-      "started_at": "2026-11-25T09:34:48.006916+00:00",
-      "completed_at": "2026-11-25T09:46:13.771447+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 19,
-      "firms_succeeded": 17,
-      "firms_failed": 2,
-      "timer_run_id": "45577435422",
-      "timer_fired_at": "2026-11-25T09:34:24.434775+00:00"
-    },
     {
       "id": "5e74939c-cc8a-4b85-9544-d5f0eab9f3a1",
       "route": "mac",
@@ -12605,7 +12598,17 @@
       "firms_failed": 4,
       "timer_run_id": "46579786632",
       "timer_fired_at": "2026-12-01T06:00:22.831569+00:00"
+    },
+    {
+      "id": "69897cde-b18e-4224-8e94-002b1d5db319",
+      "route": "mac",
+      "started_at": "2026-12-01T06:56:08.158629+00:00",
+      "completed_at": "2026-12-01T07:03:13.992627+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 4,
+      "firms_succeeded": 1,
+      "firms_failed": 3
     }
   ],
-  "published_at": "2026-12-01T06:11:29.192325+00:00"
+  "published_at": "2026-12-01T07:03:15.485064+00:00"
 }
