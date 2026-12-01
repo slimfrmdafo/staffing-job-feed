@@ -1,5 +1,5 @@
 Staffing job feed
-Published UTC: 2026-12-01T19:09:20.305418+00:00
+Published UTC: 2026-12-01T19:26:26.944128+00:00
 Repository: https://github.com/slimfrmdafo/staffing-job-feed
 Feed: https://raw.githubusercontent.com/slimfrmdafo/staffing-job-feed/feed/staffing_jobs.csv
 Rows are replaced only after a complete successful newer snapshot for that firm.
@@ -39,13 +39,13 @@ Genesis10: listings=33 contracts=31 runners=cloud snapshot_runner=cloud last_suc
   mac: OK at 2026-11-24T16:56:14.919772+00:00 {'candidates': 44, 'details_read': 44, 'kept': 35, 'enumerated': 563}
 Experis/Manpower: listings=52 contracts=51 runners=cloud+mac snapshot_runner=cloud last_success=2026-11-30T21:02:10.132238+00:00
   cloud: FAILED at 2026-12-01T19:07:59.315784+00:00 500 Server Error: Internal Server Error for url: https://www.experis.com/api/services/Jobs/searchjobs
-  mac: FAILED at 2026-12-01T15:00:42.448686+00:00 500 Server Error: Internal Server Error for url: https://www.experis.com/api/services/Jobs/searchjobs
+  mac: FAILED at 2026-12-01T19:02:59.047037+00:00 500 Server Error: Internal Server Error for url: https://www.experis.com/api/services/Jobs/searchjobs
 Addison Group: listings=1 contracts=1 runners=cloud snapshot_runner=cloud last_success=2026-12-01T19:06:26.705983+00:00
   cloud: OK at 2026-12-01T19:06:26.705983+00:00 {'enumerated': 647, 'details_read': 39, 'kept': 1, 'browser_used': False}
   mac: OK at 2026-11-27T19:27:36.776157+00:00 {'enumerated': 669, 'details_read': 41, 'kept': 1, 'browser_used': False}
 Vaco: listings=1 contracts=1 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T14:04:47.762600+00:00
   cloud: FAILED at 2026-12-01T19:06:22.234348+00:00 Vaco pagination repeated
-  mac: OK at 2026-12-01T13:56:44.941162+00:00 {'candidates': 58, 'details_read': 58, 'kept': 1, 'enumerated': 1499}
+  mac: FAILED at 2026-12-01T19:13:03.850023+00:00 HTTPSConnectionPool(host='jobs.vaco.com', port=443): Max retries exceeded with url: /api/requisitions/search?page=5 (Caused by NameResolutionError("HTTPSConnection(host='jobs.vaco.com', port=443): Failed to resolve 'jobs.vaco.com' ([Errno 8] nodename nor servname provided, or not known)"))
 The Select Group: listings=0 contracts=0 runners=cloud snapshot_runner=cloud last_success=2026-12-01T19:06:25.919832+00:00
   cloud: OK at 2026-12-01T19:06:25.919832+00:00 {'candidates': 2, 'details_read': 2, 'kept': 0, 'enumerated': 35}
 Signature Consultants: listings=3 contracts=2 runners=cloud snapshot_runner=cloud last_success=2026-12-01T19:06:34.276390+00:00
@@ -56,7 +56,7 @@ Collabera: listings=10 contracts=8 runners=cloud+mac snapshot_runner=cloud last_
   mac: FAILED at 2026-11-30T22:58:21.213713+00:00 Collabera incomplete search count
 Mindlance: listings=0 contracts=0 runners=cloud+mac snapshot_runner=none last_success=never
   cloud: FAILED at 2026-12-01T19:06:43.848899+00:00 3/96 detail pages failed: Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=22991753&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=20581610&SearchString=&StatesString=
-  mac: FAILED at 2026-12-01T15:03:35.989432+00:00 Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=
+  mac: FAILED at 2026-12-01T19:13:04.538054+00:00 HTTPSConnectionPool(host='www2.jobdiva.com', port=443): Max retries exceeded with url: /candidates/myjobs/getportaljobs.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&noofjobs=10000 (Caused by NameResolutionError("HTTPSConnection(host='www2.jobdiva.com', port=443): Failed to resolve 'www2.jobdiva.com' ([Errno 8] nodename nor servname provided, or not known)"))
 Motion Recruitment: listings=9 contracts=7 runners=cloud snapshot_runner=cloud last_success=2026-12-01T19:07:02.298893+00:00
   cloud: OK at 2026-12-01T19:07:02.298893+00:00 {'candidates': 87, 'details_read': 87, 'kept': 9, 'enumerated': 742}
   mac: OK at 2026-11-25T08:56:48.352706+00:00 {'candidates': 90, 'details_read': 90, 'kept': 9, 'enumerated': 771}
@@ -66,7 +66,6 @@ METADATA posted_contacts=50 named_clients=0 required_certifications=7
 Blank optional fields mean the posting did not supply a usable explicit value. Posted contacts can be individuals or recruitment teams.
 
 Recent unattended runs:
-{"completed_at": "2026-12-01T14:03:18.546196+00:00", "firms_attempted": 3, "firms_failed": 2, "firms_succeeded": 1, "id": "493c89a1-44df-472a-a6f7-9f83f2918115", "route": "mac", "started_at": "2026-12-01T13:56:07.932068+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-12-01T14:11:50.181372+00:00", "firms_attempted": 19, "firms_failed": 2, "firms_succeeded": 17, "id": "46662802458", "route": "cloud", "started_at": "2026-12-01T14:02:12.969508+00:00", "timer_fired_at": "2026-12-01T14:02:02.094456+00:00", "timer_run_id": "46652081545", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-01T15:03:35.999000+00:00", "firms_attempted": 2, "firms_failed": 2, "firms_succeeded": 0, "id": "2871f3fc-584b-43c0-a141-73e359ab3461", "route": "mac", "started_at": "2026-12-01T14:56:36.682009+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-12-01T15:10:32.540032+00:00", "firms_attempted": 19, "firms_failed": 3, "firms_succeeded": 16, "id": "46674304126", "route": "cloud", "started_at": "2026-12-01T15:02:28.051824+00:00", "timer_fired_at": "2026-12-01T15:02:14.150855+00:00", "timer_run_id": "46662797952", "trigger": "cloud_clock"}
@@ -74,3 +73,4 @@ Recent unattended runs:
 {"completed_at": "2026-12-01T17:14:58.811566+00:00", "firms_attempted": 19, "firms_failed": 3, "firms_succeeded": 16, "id": "46698464627", "route": "cloud", "started_at": "2026-12-01T17:02:57.009826+00:00", "timer_fired_at": "2026-12-01T17:02:39.804977+00:00", "timer_run_id": "46686355147", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-01T18:13:42.843847+00:00", "firms_attempted": 19, "firms_failed": 3, "firms_succeeded": 16, "id": "46710186103", "route": "cloud", "started_at": "2026-12-01T18:03:07.326332+00:00", "timer_fired_at": "2026-12-01T18:02:51.603902+00:00", "timer_run_id": "46698458730", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-01T19:09:18.757187+00:00", "firms_attempted": 19, "firms_failed": 5, "firms_succeeded": 14, "id": "46721849787", "route": "cloud", "started_at": "2026-12-01T19:03:14.621013+00:00", "timer_fired_at": "2026-12-01T19:03:03.817530+00:00", "timer_run_id": "46710181830", "trigger": "cloud_clock"}
+{"completed_at": "2026-12-01T19:13:04.539314+00:00", "firms_attempted": 3, "firms_failed": 3, "firms_succeeded": 0, "id": "269743ca-2ee1-4e97-a468-1d34ed348536", "route": "mac", "started_at": "2026-12-01T18:56:53.397433+00:00", "trigger": "mac_launchd"}
