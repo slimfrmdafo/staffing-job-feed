@@ -557,17 +557,10 @@
         "cloud": {
           "firm": "Bank of America",
           "route": "cloud",
-          "started_at": "2026-12-01T12:33:55.115630+00:00",
-          "completed_at": "2026-12-01T12:35:03.611784+00:00",
-          "ok": true,
-          "info": {
-            "enumerated": 2059,
-            "enumerated_raw": 2059,
-            "advertised": 2059,
-            "details_read": 143,
-            "kept": 25,
-            "method": "employer search service + canonical full detail pages"
-          }
+          "started_at": "2026-12-01T13:34:44.134888+00:00",
+          "completed_at": "2026-12-01T13:34:50.492589+00:00",
+          "ok": false,
+          "error": "CollectionError: 403 Client Error: Forbidden for url: https://careers.bankofamerica.com/services/jobssearchservlet?start=0&rows=100&search=getAllJobs"
         },
         "mac": {
           "firm": "Bank of America",
@@ -904,26 +897,10 @@
         "cloud": {
           "firm": "Wells Fargo",
           "route": "cloud",
-          "started_at": "2026-12-01T12:33:55.116794+00:00",
-          "completed_at": "2026-12-01T12:34:40.955708+00:00",
-          "ok": true,
-          "info": {
-            "enumerated": 946,
-            "enumerated_raw": 946,
-            "advertised": 946,
-            "location_partitions": 0,
-            "partition_advertised_counts": [],
-            "unpublished_index_ids": [],
-            "details_read": 20,
-            "closed_during_pull": 0,
-            "kept": 14,
-            "method": "ordinary browser + first-party full posting endpoint",
-            "scope_facets": {
-              "locationCountry": [
-                "bc33aa3152ec42d4995f4791a106ed09"
-              ]
-            }
-          }
+          "started_at": "2026-12-01T13:34:44.135776+00:00",
+          "completed_at": "2026-12-01T13:35:32.818457+00:00",
+          "ok": false,
+          "error": "CollectionError: Workday advertised 953, read 954"
         },
         "mac": {
           "firm": "Wells Fargo",
@@ -1665,16 +1642,18 @@
         "cloud": {
           "firm": "Truist",
           "route": "cloud",
-          "started_at": "2026-12-01T12:33:55.117155+00:00",
-          "completed_at": "2026-12-01T12:35:11.822632+00:00",
+          "started_at": "2026-12-01T13:34:44.136014+00:00",
+          "completed_at": "2026-12-01T13:36:29.596181+00:00",
           "ok": true,
           "info": {
-            "enumerated": 1262,
-            "enumerated_raw": 1262,
-            "advertised": 1262,
+            "enumerated": 1264,
+            "enumerated_raw": 1264,
+            "advertised": 1264,
             "location_partitions": 0,
             "partition_advertised_counts": [],
-            "unpublished_index_ids": [],
+            "unpublished_index_ids": [
+              "R0122123"
+            ],
             "details_read": 43,
             "closed_during_pull": 0,
             "kept": 32,
@@ -1691,8 +1670,8 @@
           "error": "CollectionError: Workday advertised 1343, read 1345"
         }
       },
-      "snapshot_at": "2026-12-01T12:33:55.117155+00:00",
-      "completed_at": "2026-12-01T12:35:11.822632+00:00",
+      "snapshot_at": "2026-12-01T13:34:44.136014+00:00",
+      "completed_at": "2026-12-01T13:36:29.596181+00:00",
       "snapshot_route": "cloud"
     },
     "Duke Energy": {
@@ -1768,8 +1747,8 @@
         "cloud": {
           "firm": "Duke Energy",
           "route": "cloud",
-          "started_at": "2026-12-01T12:33:55.117642+00:00",
-          "completed_at": "2026-12-01T12:34:00.726237+00:00",
+          "started_at": "2026-12-01T13:34:44.136176+00:00",
+          "completed_at": "2026-12-01T13:34:54.401004+00:00",
           "ok": true,
           "info": {
             "enumerated": 51,
@@ -1806,8 +1785,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:33:55.117642+00:00",
-      "completed_at": "2026-12-01T12:34:00.726237+00:00",
+      "snapshot_at": "2026-12-01T13:34:44.136176+00:00",
+      "completed_at": "2026-12-01T13:34:54.401004+00:00",
       "snapshot_route": "cloud"
     },
     "Lowe's": {
@@ -1993,10 +1972,18 @@
         "cloud": {
           "firm": "Lowe's",
           "route": "cloud",
-          "started_at": "2026-12-01T12:34:00.726305+00:00",
-          "completed_at": "2026-12-01T12:34:20.938450+00:00",
-          "ok": false,
-          "error": "CollectionError: Employer full JobPosting missing: https://talent.lowes.com/us/en/job/JR-02722303"
+          "started_at": "2026-12-01T13:34:50.492667+00:00",
+          "completed_at": "2026-12-01T13:35:15.078935+00:00",
+          "ok": true,
+          "info": {
+            "enumerated": 4530,
+            "enumerated_raw": 4530,
+            "advertised": 4530,
+            "details_read": 14,
+            "kept": 8,
+            "method": "employer current search widget + canonical full detail pages",
+            "known_missing_details_rechecked": 0
+          }
         },
         "mac": {
           "firm": "Lowe's",
@@ -2015,9 +2002,9 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T13:34:34.096825+00:00",
-      "completed_at": "2026-12-01T13:34:58.414137+00:00",
-      "snapshot_route": "mac"
+      "snapshot_at": "2026-12-01T13:34:50.492667+00:00",
+      "completed_at": "2026-12-01T13:35:15.078935+00:00",
+      "snapshot_route": "cloud"
     },
     "Ally Financial": {
       "rows": [
@@ -2092,8 +2079,8 @@
         "cloud": {
           "firm": "Ally Financial",
           "route": "cloud",
-          "started_at": "2026-12-01T12:34:20.954320+00:00",
-          "completed_at": "2026-12-01T12:34:27.290965+00:00",
+          "started_at": "2026-12-01T13:34:54.401070+00:00",
+          "completed_at": "2026-12-01T13:35:02.211970+00:00",
           "ok": true,
           "info": {
             "enumerated": 72,
@@ -2114,8 +2101,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:34:20.954320+00:00",
-      "completed_at": "2026-12-01T12:34:27.290965+00:00",
+      "snapshot_at": "2026-12-01T13:34:54.401070+00:00",
+      "completed_at": "2026-12-01T13:35:02.211970+00:00",
       "snapshot_route": "cloud"
     },
     "TIAA": {
@@ -2169,13 +2156,13 @@
         "cloud": {
           "firm": "TIAA",
           "route": "cloud",
-          "started_at": "2026-12-01T12:34:27.291027+00:00",
-          "completed_at": "2026-12-01T12:34:35.174094+00:00",
+          "started_at": "2026-12-01T13:35:02.212024+00:00",
+          "completed_at": "2026-12-01T13:35:12.383246+00:00",
           "ok": true,
           "info": {
-            "enumerated": 94,
-            "enumerated_raw": 94,
-            "advertised": 94,
+            "enumerated": 95,
+            "enumerated_raw": 95,
+            "advertised": 95,
             "location_partitions": 0,
             "partition_advertised_counts": [],
             "unpublished_index_ids": [],
@@ -2215,8 +2202,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:34:27.291027+00:00",
-      "completed_at": "2026-12-01T12:34:35.174094+00:00",
+      "snapshot_at": "2026-12-01T13:35:02.212024+00:00",
+      "completed_at": "2026-12-01T13:35:12.383246+00:00",
       "snapshot_route": "cloud"
     },
     "Citigroup": {
@@ -2380,13 +2367,13 @@
         "cloud": {
           "firm": "Citigroup",
           "route": "cloud",
-          "started_at": "2026-12-01T12:34:35.174170+00:00",
-          "completed_at": "2026-12-01T12:36:28.833787+00:00",
+          "started_at": "2026-12-01T13:35:12.383297+00:00",
+          "completed_at": "2026-12-01T13:36:56.326496+00:00",
           "ok": true,
           "info": {
-            "enumerated": 1400,
-            "enumerated_raw": 1400,
-            "advertised": 1400,
+            "enumerated": 1399,
+            "enumerated_raw": 1399,
+            "advertised": 1399,
             "location_partitions": 0,
             "partition_advertised_counts": [],
             "unpublished_index_ids": [],
@@ -2426,8 +2413,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:34:35.174170+00:00",
-      "completed_at": "2026-12-01T12:36:28.833787+00:00",
+      "snapshot_at": "2026-12-01T13:35:12.383297+00:00",
+      "completed_at": "2026-12-01T13:36:56.326496+00:00",
       "snapshot_route": "cloud"
     },
     "AT&T": {
@@ -2436,18 +2423,16 @@
         "cloud": {
           "firm": "AT&T",
           "route": "cloud",
-          "started_at": "2026-12-01T12:34:40.955776+00:00",
-          "completed_at": "2026-12-01T12:35:09.872902+00:00",
+          "started_at": "2026-12-01T13:35:15.078997+00:00",
+          "completed_at": "2026-12-01T13:35:51.314236+00:00",
           "ok": true,
           "info": {
-            "enumerated": 1033,
-            "enumerated_raw": 1033,
-            "advertised": 1033,
+            "enumerated": 1032,
+            "enumerated_raw": 1032,
+            "advertised": 1032,
             "location_partitions": 0,
             "partition_advertised_counts": [],
-            "unpublished_index_ids": [
-              "R-128967"
-            ],
+            "unpublished_index_ids": [],
             "details_read": 8,
             "closed_during_pull": 0,
             "kept": 0,
@@ -2460,8 +2445,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:34:40.955776+00:00",
-      "completed_at": "2026-12-01T12:35:09.872902+00:00",
+      "snapshot_at": "2026-12-01T13:35:15.078997+00:00",
+      "completed_at": "2026-12-01T13:35:51.314236+00:00",
       "snapshot_route": "cloud"
     },
     "Trane Technologies": {
@@ -2537,8 +2522,8 @@
         "cloud": {
           "firm": "Trane Technologies",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:03.611906+00:00",
-          "completed_at": "2026-12-01T12:35:38.850152+00:00",
+          "started_at": "2026-12-01T13:35:32.818495+00:00",
+          "completed_at": "2026-12-01T13:36:02.463092+00:00",
           "ok": true,
           "info": {
             "enumerated": 854,
@@ -2559,8 +2544,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:35:03.611906+00:00",
-      "completed_at": "2026-12-01T12:35:38.850152+00:00",
+      "snapshot_at": "2026-12-01T13:35:32.818495+00:00",
+      "completed_at": "2026-12-01T13:36:02.463092+00:00",
       "snapshot_route": "cloud"
     },
     "The Hartford": {
@@ -2592,13 +2577,13 @@
         "cloud": {
           "firm": "The Hartford",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:09.872972+00:00",
-          "completed_at": "2026-12-01T12:35:21.662845+00:00",
+          "started_at": "2026-12-01T13:35:51.314303+00:00",
+          "completed_at": "2026-12-01T13:36:04.668675+00:00",
           "ok": true,
           "info": {
-            "enumerated": 139,
-            "enumerated_raw": 139,
-            "advertised": 139,
+            "enumerated": 137,
+            "enumerated_raw": 137,
+            "advertised": 137,
             "location_partitions": 0,
             "partition_advertised_counts": [],
             "unpublished_index_ids": [],
@@ -2638,8 +2623,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:35:09.872972+00:00",
-      "completed_at": "2026-12-01T12:35:21.662845+00:00",
+      "snapshot_at": "2026-12-01T13:35:51.314303+00:00",
+      "completed_at": "2026-12-01T13:36:04.668675+00:00",
       "snapshot_route": "cloud"
     },
     "Albemarle": {
@@ -2715,8 +2700,8 @@
         "cloud": {
           "firm": "Albemarle",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:11.822710+00:00",
-          "completed_at": "2026-12-01T12:35:25.111471+00:00",
+          "started_at": "2026-12-01T13:36:02.463148+00:00",
+          "completed_at": "2026-12-01T13:36:13.350756+00:00",
           "ok": true,
           "info": {
             "enumerated": 77,
@@ -2733,8 +2718,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:35:11.822710+00:00",
-      "completed_at": "2026-12-01T12:35:25.111471+00:00",
+      "snapshot_at": "2026-12-01T13:36:02.463148+00:00",
+      "completed_at": "2026-12-01T13:36:13.350756+00:00",
       "snapshot_route": "cloud"
     },
     "Sunbelt Rentals": {
@@ -2832,8 +2817,8 @@
         "cloud": {
           "firm": "Sunbelt Rentals",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:21.662942+00:00",
-          "completed_at": "2026-12-01T12:35:51.810333+00:00",
+          "started_at": "2026-12-01T13:36:04.668734+00:00",
+          "completed_at": "2026-12-01T13:36:35.346863+00:00",
           "ok": true,
           "info": {
             "enumerated": 899,
@@ -2841,7 +2826,10 @@
             "advertised": 899,
             "location_partitions": 0,
             "partition_advertised_counts": [],
-            "unpublished_index_ids": [],
+            "unpublished_index_ids": [
+              "2026-17741",
+              "2026-18965"
+            ],
             "details_read": 10,
             "closed_during_pull": 0,
             "kept": 4,
@@ -2854,8 +2842,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:35:21.662942+00:00",
-      "completed_at": "2026-12-01T12:35:51.810333+00:00",
+      "snapshot_at": "2026-12-01T13:36:04.668734+00:00",
+      "completed_at": "2026-12-01T13:36:35.346863+00:00",
       "snapshot_route": "cloud"
     },
     "Premier": {
@@ -2909,8 +2897,8 @@
         "cloud": {
           "firm": "Premier",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:25.111535+00:00",
-          "completed_at": "2026-12-01T12:35:31.522670+00:00",
+          "started_at": "2026-12-01T13:36:13.350815+00:00",
+          "completed_at": "2026-12-01T13:36:21.973148+00:00",
           "ok": true,
           "info": {
             "enumerated": 40,
@@ -2927,8 +2915,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:35:25.111535+00:00",
-      "completed_at": "2026-12-01T12:35:31.522670+00:00",
+      "snapshot_at": "2026-12-01T13:36:13.350815+00:00",
+      "completed_at": "2026-12-01T13:36:21.973148+00:00",
       "snapshot_route": "cloud"
     },
     "RXO": {
@@ -2937,8 +2925,8 @@
         "cloud": {
           "firm": "RXO",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:31.522731+00:00",
-          "completed_at": "2026-12-01T12:35:48.268479+00:00",
+          "started_at": "2026-12-01T13:36:21.973202+00:00",
+          "completed_at": "2026-12-01T13:36:33.054280+00:00",
           "ok": true,
           "info": {
             "enumerated": 315,
@@ -2959,8 +2947,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:35:31.522731+00:00",
-      "completed_at": "2026-12-01T12:35:48.268479+00:00",
+      "snapshot_at": "2026-12-01T13:36:21.973202+00:00",
+      "completed_at": "2026-12-01T13:36:33.054280+00:00",
       "snapshot_route": "cloud"
     },
     "Carrier Global": {
@@ -3058,13 +3046,13 @@
         "cloud": {
           "firm": "Carrier Global",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:38.850227+00:00",
-          "completed_at": "2026-12-01T12:36:03.456191+00:00",
+          "started_at": "2026-12-01T13:36:29.596238+00:00",
+          "completed_at": "2026-12-01T13:36:56.098648+00:00",
           "ok": true,
           "info": {
-            "enumerated": 365,
-            "enumerated_raw": 365,
-            "advertised": 365,
+            "enumerated": 366,
+            "enumerated_raw": 366,
+            "advertised": 366,
             "location_partitions": 0,
             "partition_advertised_counts": [],
             "unpublished_index_ids": [],
@@ -3104,8 +3092,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:35:38.850227+00:00",
-      "completed_at": "2026-12-01T12:36:03.456191+00:00",
+      "snapshot_at": "2026-12-01T13:36:29.596238+00:00",
+      "completed_at": "2026-12-01T13:36:56.098648+00:00",
       "snapshot_route": "cloud"
     },
     "Hendrick Automotive Group": {
@@ -3114,13 +3102,13 @@
         "cloud": {
           "firm": "Hendrick Automotive Group",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:48.268548+00:00",
-          "completed_at": "2026-12-01T12:36:04.250469+00:00",
+          "started_at": "2026-12-01T13:36:33.054341+00:00",
+          "completed_at": "2026-12-01T13:36:46.483436+00:00",
           "ok": true,
           "info": {
-            "enumerated": 374,
-            "enumerated_raw": 374,
-            "advertised": 374,
+            "enumerated": 373,
+            "enumerated_raw": 373,
+            "advertised": 373,
             "location_partitions": 0,
             "partition_advertised_counts": [],
             "unpublished_index_ids": [],
@@ -3140,8 +3128,8 @@
           "error": "CollectionError: Workday search ID/path missing: {'bulletFields': ['R-81925', ',']}"
         }
       },
-      "snapshot_at": "2026-12-01T12:35:48.268548+00:00",
-      "completed_at": "2026-12-01T12:36:04.250469+00:00",
+      "snapshot_at": "2026-12-01T13:36:33.054341+00:00",
+      "completed_at": "2026-12-01T13:36:46.483436+00:00",
       "snapshot_route": "cloud"
     },
     "American Tire Distributors": {
@@ -3150,13 +3138,13 @@
         "cloud": {
           "firm": "American Tire Distributors",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:51.810402+00:00",
-          "completed_at": "2026-12-01T12:35:59.994478+00:00",
+          "started_at": "2026-12-01T13:36:35.346922+00:00",
+          "completed_at": "2026-12-01T13:36:46.345910+00:00",
           "ok": true,
           "info": {
-            "enumerated": 206,
-            "enumerated_raw": 206,
-            "advertised": 206,
+            "enumerated": 205,
+            "enumerated_raw": 205,
+            "advertised": 205,
             "location_partitions": 0,
             "partition_advertised_counts": [],
             "unpublished_index_ids": [],
@@ -3168,8 +3156,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:35:51.810402+00:00",
-      "completed_at": "2026-12-01T12:35:59.994478+00:00",
+      "snapshot_at": "2026-12-01T13:36:35.346922+00:00",
+      "completed_at": "2026-12-01T13:36:46.345910+00:00",
       "snapshot_route": "cloud"
     },
     "Movement Mortgage": {
@@ -3178,8 +3166,8 @@
         "cloud": {
           "firm": "Movement Mortgage",
           "route": "cloud",
-          "started_at": "2026-12-01T12:35:59.994538+00:00",
-          "completed_at": "2026-12-01T12:36:03.893987+00:00",
+          "started_at": "2026-12-01T13:36:46.345970+00:00",
+          "completed_at": "2026-12-01T13:36:50.069644+00:00",
           "ok": true,
           "info": {
             "enumerated": 11,
@@ -3196,8 +3184,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:35:59.994538+00:00",
-      "completed_at": "2026-12-01T12:36:03.893987+00:00",
+      "snapshot_at": "2026-12-01T13:36:46.345970+00:00",
+      "completed_at": "2026-12-01T13:36:50.069644+00:00",
       "snapshot_route": "cloud"
     },
     "Kohl's": {
@@ -3206,8 +3194,8 @@
         "cloud": {
           "firm": "Kohl's",
           "route": "cloud",
-          "started_at": "2026-12-01T12:36:03.456253+00:00",
-          "completed_at": "2026-12-01T12:38:46.542063+00:00",
+          "started_at": "2026-12-01T13:36:46.483496+00:00",
+          "completed_at": "2026-12-01T13:39:17.811380+00:00",
           "ok": true,
           "info": {
             "enumerated": 5944,
@@ -3237,8 +3225,8 @@
           "error": "CollectionError: Browser HTTP 500: https://kohls.wd1.myworkdayjobs.com/KohlsCareers"
         }
       },
-      "snapshot_at": "2026-12-01T12:36:03.456253+00:00",
-      "completed_at": "2026-12-01T12:38:46.542063+00:00",
+      "snapshot_at": "2026-12-01T13:36:46.483496+00:00",
+      "completed_at": "2026-12-01T13:39:17.811380+00:00",
       "snapshot_route": "cloud"
     },
     "OrthoCarolina": {
@@ -3270,8 +3258,8 @@
         "cloud": {
           "firm": "OrthoCarolina",
           "route": "cloud",
-          "started_at": "2026-12-01T12:36:03.894072+00:00",
-          "completed_at": "2026-12-01T12:36:07.835649+00:00",
+          "started_at": "2026-12-01T13:36:50.069691+00:00",
+          "completed_at": "2026-12-01T13:36:54.079159+00:00",
           "ok": true,
           "info": {
             "enumerated": 58,
@@ -3288,8 +3276,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:36:03.894072+00:00",
-      "completed_at": "2026-12-01T12:36:07.835649+00:00",
+      "snapshot_at": "2026-12-01T13:36:50.069691+00:00",
+      "completed_at": "2026-12-01T13:36:54.079159+00:00",
       "snapshot_route": "cloud"
     },
     "Campbell Snacks": {
@@ -3387,13 +3375,13 @@
         "cloud": {
           "firm": "Campbell Snacks",
           "route": "cloud",
-          "started_at": "2026-12-01T12:36:04.250555+00:00",
-          "completed_at": "2026-12-01T12:36:13.546848+00:00",
+          "started_at": "2026-12-01T13:36:54.079214+00:00",
+          "completed_at": "2026-12-01T13:37:02.953522+00:00",
           "ok": true,
           "info": {
-            "enumerated": 289,
-            "enumerated_raw": 289,
-            "advertised": 289,
+            "enumerated": 290,
+            "enumerated_raw": 290,
+            "advertised": 290,
             "location_partitions": 0,
             "partition_advertised_counts": [],
             "unpublished_index_ids": [],
@@ -3405,8 +3393,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:36:04.250555+00:00",
-      "completed_at": "2026-12-01T12:36:13.546848+00:00",
+      "snapshot_at": "2026-12-01T13:36:54.079214+00:00",
+      "completed_at": "2026-12-01T13:37:02.953522+00:00",
       "snapshot_route": "cloud"
     },
     "J.B. Hunt": {
@@ -3415,8 +3403,8 @@
         "cloud": {
           "firm": "J.B. Hunt",
           "route": "cloud",
-          "started_at": "2026-12-01T12:36:07.835726+00:00",
-          "completed_at": "2026-12-01T12:36:26.614690+00:00",
+          "started_at": "2026-12-01T13:36:56.098696+00:00",
+          "completed_at": "2026-12-01T13:37:13.254706+00:00",
           "ok": true,
           "info": {
             "enumerated": 400,
@@ -3437,8 +3425,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:36:07.835726+00:00",
-      "completed_at": "2026-12-01T12:36:26.614690+00:00",
+      "snapshot_at": "2026-12-01T13:36:56.098696+00:00",
+      "completed_at": "2026-12-01T13:37:13.254706+00:00",
       "snapshot_route": "cloud"
     },
     "Dick's Sporting Goods": {
@@ -3470,16 +3458,16 @@
         "cloud": {
           "firm": "Dick's Sporting Goods",
           "route": "cloud",
-          "started_at": "2026-12-01T12:36:13.546931+00:00",
-          "completed_at": "2026-12-01T12:37:39.575296+00:00",
+          "started_at": "2026-12-01T13:36:56.326562+00:00",
+          "completed_at": "2026-12-01T13:38:34.777454+00:00",
           "ok": true,
           "info": {
-            "enumerated": 3081,
-            "enumerated_raw": 3081,
+            "enumerated": 3080,
+            "enumerated_raw": 3080,
             "advertised": 2000,
             "location_partitions": 3,
             "partition_advertised_counts": [
-              1496,
+              1495,
               1495,
               90
             ],
@@ -3492,8 +3480,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:36:13.546931+00:00",
-      "completed_at": "2026-12-01T12:37:39.575296+00:00",
+      "snapshot_at": "2026-12-01T13:36:56.326562+00:00",
+      "completed_at": "2026-12-01T13:38:34.777454+00:00",
       "snapshot_route": "cloud"
     },
     "Prysmian Group": {
@@ -3502,8 +3490,8 @@
         "cloud": {
           "firm": "Prysmian Group",
           "route": "cloud",
-          "started_at": "2026-12-01T12:36:26.614758+00:00",
-          "completed_at": "2026-12-01T12:36:39.630574+00:00",
+          "started_at": "2026-12-01T13:37:02.953574+00:00",
+          "completed_at": "2026-12-01T13:37:17.478944+00:00",
           "ok": true,
           "info": {
             "enumerated": 168,
@@ -3548,8 +3536,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:36:26.614758+00:00",
-      "completed_at": "2026-12-01T12:36:39.630574+00:00",
+      "snapshot_at": "2026-12-01T13:37:02.953574+00:00",
+      "completed_at": "2026-12-01T13:37:17.478944+00:00",
       "snapshot_route": "cloud"
     },
     "Ryder System": {
@@ -3558,8 +3546,8 @@
         "cloud": {
           "firm": "Ryder System",
           "route": "cloud",
-          "started_at": "2026-12-01T12:36:28.833872+00:00",
-          "completed_at": "2026-12-01T12:36:52.063873+00:00",
+          "started_at": "2026-12-01T13:37:13.254756+00:00",
+          "completed_at": "2026-12-01T13:37:34.622356+00:00",
           "ok": true,
           "info": {
             "enumerated": 339,
@@ -3580,8 +3568,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:36:28.833872+00:00",
-      "completed_at": "2026-12-01T12:36:52.063873+00:00",
+      "snapshot_at": "2026-12-01T13:37:13.254756+00:00",
+      "completed_at": "2026-12-01T13:37:34.622356+00:00",
       "snapshot_route": "cloud"
     },
     "Curtiss-Wright": {
@@ -3613,8 +3601,8 @@
         "cloud": {
           "firm": "Curtiss-Wright",
           "route": "cloud",
-          "started_at": "2026-12-01T12:36:39.630640+00:00",
-          "completed_at": "2026-12-01T12:37:15.770386+00:00",
+          "started_at": "2026-12-01T13:37:17.479007+00:00",
+          "completed_at": "2026-12-01T13:37:48.567877+00:00",
           "ok": true,
           "info": {
             "enumerated": 366,
@@ -3631,8 +3619,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:36:39.630640+00:00",
-      "completed_at": "2026-12-01T12:37:15.770386+00:00",
+      "snapshot_at": "2026-12-01T13:37:17.479007+00:00",
+      "completed_at": "2026-12-01T13:37:48.567877+00:00",
       "snapshot_route": "cloud"
     },
     "Rosendin Electric": {
@@ -3752,13 +3740,13 @@
         "cloud": {
           "firm": "Rosendin Electric",
           "route": "cloud",
-          "started_at": "2026-12-01T12:36:52.064001+00:00",
-          "completed_at": "2026-12-01T12:37:36.129092+00:00",
+          "started_at": "2026-12-01T13:37:34.622406+00:00",
+          "completed_at": "2026-12-01T13:38:30.577293+00:00",
           "ok": true,
           "info": {
-            "enumerated": 367,
-            "enumerated_raw": 367,
-            "advertised": 367,
+            "enumerated": 368,
+            "enumerated_raw": 368,
+            "advertised": 368,
             "location_partitions": 0,
             "partition_advertised_counts": [],
             "unpublished_index_ids": [],
@@ -3790,8 +3778,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:36:52.064001+00:00",
-      "completed_at": "2026-12-01T12:37:36.129092+00:00",
+      "snapshot_at": "2026-12-01T13:37:34.622406+00:00",
+      "completed_at": "2026-12-01T13:38:30.577293+00:00",
       "snapshot_route": "cloud"
     },
     "Celgard": {
@@ -3823,8 +3811,8 @@
         "cloud": {
           "firm": "Celgard",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:15.770458+00:00",
-          "completed_at": "2026-12-01T12:37:20.934980+00:00",
+          "started_at": "2026-12-01T13:37:48.567934+00:00",
+          "completed_at": "2026-12-01T13:37:52.834042+00:00",
           "ok": true,
           "info": {
             "enumerated": 24,
@@ -3848,8 +3836,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:37:15.770458+00:00",
-      "completed_at": "2026-12-01T12:37:20.934980+00:00",
+      "snapshot_at": "2026-12-01T13:37:48.567934+00:00",
+      "completed_at": "2026-12-01T13:37:52.834042+00:00",
       "snapshot_route": "cloud"
     },
     "UFP Industries": {
@@ -3881,8 +3869,8 @@
         "cloud": {
           "firm": "UFP Industries",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:20.935054+00:00",
-          "completed_at": "2026-12-01T12:37:31.021103+00:00",
+          "started_at": "2026-12-01T13:37:52.834102+00:00",
+          "completed_at": "2026-12-01T13:38:05.608165+00:00",
           "ok": true,
           "info": {
             "enumerated": 389,
@@ -3925,8 +3913,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:37:20.935054+00:00",
-      "completed_at": "2026-12-01T12:37:31.021103+00:00",
+      "snapshot_at": "2026-12-01T13:37:52.834102+00:00",
+      "completed_at": "2026-12-01T13:38:05.608165+00:00",
       "snapshot_route": "cloud"
     },
     "Husqvarna Group": {
@@ -3958,8 +3946,8 @@
         "cloud": {
           "firm": "Husqvarna Group",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:31.021170+00:00",
-          "completed_at": "2026-12-01T12:37:38.617487+00:00",
+          "started_at": "2026-12-01T13:38:05.608219+00:00",
+          "completed_at": "2026-12-01T13:38:13.592660+00:00",
           "ok": true,
           "info": {
             "enumerated": 37,
@@ -3988,8 +3976,8 @@
           "error": "CollectionError: Browser HTTP 500: https://husqvarna.wd3.myworkdayjobs.com/External"
         }
       },
-      "snapshot_at": "2026-12-01T12:37:31.021170+00:00",
-      "completed_at": "2026-12-01T12:37:38.617487+00:00",
+      "snapshot_at": "2026-12-01T13:38:05.608219+00:00",
+      "completed_at": "2026-12-01T13:38:13.592660+00:00",
       "snapshot_route": "cloud"
     },
     "CLA": {
@@ -4065,8 +4053,8 @@
         "cloud": {
           "firm": "CLA",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:36.129157+00:00",
-          "completed_at": "2026-12-01T12:37:53.613585+00:00",
+          "started_at": "2026-12-01T13:38:13.592705+00:00",
+          "completed_at": "2026-12-01T13:38:30.292211+00:00",
           "ok": true,
           "info": {
             "enumerated": 332,
@@ -4091,8 +4079,8 @@
           "error": "CollectionError: Browser HTTP 500: https://cliftonlarsonallen.wd1.myworkdayjobs.com/CLA"
         }
       },
-      "snapshot_at": "2026-12-01T12:37:36.129157+00:00",
-      "completed_at": "2026-12-01T12:37:53.613585+00:00",
+      "snapshot_at": "2026-12-01T13:38:13.592705+00:00",
+      "completed_at": "2026-12-01T13:38:30.292211+00:00",
       "snapshot_route": "cloud"
     },
     "Whistle Express Car Wash": {
@@ -4101,13 +4089,13 @@
         "cloud": {
           "firm": "Whistle Express Car Wash",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:38.617547+00:00",
-          "completed_at": "2026-12-01T12:37:46.855424+00:00",
+          "started_at": "2026-12-01T13:38:30.292260+00:00",
+          "completed_at": "2026-12-01T13:38:41.061740+00:00",
           "ok": true,
           "info": {
-            "enumerated": 450,
-            "enumerated_raw": 450,
-            "advertised": 450,
+            "enumerated": 449,
+            "enumerated_raw": 449,
+            "advertised": 449,
             "location_partitions": 0,
             "partition_advertised_counts": [],
             "unpublished_index_ids": [],
@@ -4123,8 +4111,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:37:38.617547+00:00",
-      "completed_at": "2026-12-01T12:37:46.855424+00:00",
+      "snapshot_at": "2026-12-01T13:38:30.292260+00:00",
+      "completed_at": "2026-12-01T13:38:41.061740+00:00",
       "snapshot_route": "cloud"
     },
     "Comporium": {
@@ -4133,8 +4121,8 @@
         "cloud": {
           "firm": "Comporium",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:39.575386+00:00",
-          "completed_at": "2026-12-01T12:37:44.825818+00:00",
+          "started_at": "2026-12-01T13:38:30.577435+00:00",
+          "completed_at": "2026-12-01T13:38:35.559727+00:00",
           "ok": true,
           "info": {
             "enumerated": 2,
@@ -4151,8 +4139,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:37:39.575386+00:00",
-      "completed_at": "2026-12-01T12:37:44.825818+00:00",
+      "snapshot_at": "2026-12-01T13:38:30.577435+00:00",
+      "completed_at": "2026-12-01T13:38:35.559727+00:00",
       "snapshot_route": "cloud"
     },
     "Pepsi Bottling Ventures": {
@@ -4161,8 +4149,8 @@
         "cloud": {
           "firm": "Pepsi Bottling Ventures",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:44.825878+00:00",
-          "completed_at": "2026-12-01T12:37:46.916127+00:00",
+          "started_at": "2026-12-01T13:38:34.777508+00:00",
+          "completed_at": "2026-12-01T13:38:36.567421+00:00",
           "ok": false,
           "error": "CollectionError: Workday site configuration missing"
         },
@@ -4208,8 +4196,8 @@
         "cloud": {
           "firm": "North Carolina State Government",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:46.855502+00:00",
-          "completed_at": "2026-12-01T12:38:10.248648+00:00",
+          "started_at": "2026-12-01T13:38:35.559785+00:00",
+          "completed_at": "2026-12-01T13:39:04.001730+00:00",
           "ok": true,
           "info": {
             "enumerated": 695,
@@ -4226,8 +4214,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:37:46.855502+00:00",
-      "completed_at": "2026-12-01T12:38:10.248648+00:00",
+      "snapshot_at": "2026-12-01T13:38:35.559785+00:00",
+      "completed_at": "2026-12-01T13:39:04.001730+00:00",
       "snapshot_route": "cloud"
     },
     "Charlotte Douglas International Airport": {
@@ -4236,8 +4224,8 @@
         "cloud": {
           "firm": "Charlotte Douglas International Airport",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:46.916167+00:00",
-          "completed_at": "2026-12-01T12:37:52.887022+00:00",
+          "started_at": "2026-12-01T13:38:36.567455+00:00",
+          "completed_at": "2026-12-01T13:38:41.716445+00:00",
           "ok": true,
           "info": {
             "enumerated": 35,
@@ -4254,8 +4242,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:37:46.916167+00:00",
-      "completed_at": "2026-12-01T12:37:52.887022+00:00",
+      "snapshot_at": "2026-12-01T13:38:36.567455+00:00",
+      "completed_at": "2026-12-01T13:38:41.716445+00:00",
       "snapshot_route": "cloud"
     },
     "City of Charlotte": {
@@ -4264,8 +4252,8 @@
         "cloud": {
           "firm": "City of Charlotte",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:52.887087+00:00",
-          "completed_at": "2026-12-01T12:37:57.894463+00:00",
+          "started_at": "2026-12-01T13:38:41.061800+00:00",
+          "completed_at": "2026-12-01T13:38:44.684593+00:00",
           "ok": true,
           "info": {
             "enumerated": 35,
@@ -4282,8 +4270,8 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:37:52.887087+00:00",
-      "completed_at": "2026-12-01T12:37:57.894463+00:00",
+      "snapshot_at": "2026-12-01T13:38:41.061800+00:00",
+      "completed_at": "2026-12-01T13:38:44.684593+00:00",
       "snapshot_route": "cloud"
     },
     "Honeywell": {
@@ -4491,13 +4479,13 @@
         "cloud": {
           "firm": "Honeywell",
           "route": "cloud",
-          "started_at": "2026-12-01T12:37:53.613644+00:00",
-          "completed_at": "2026-12-01T12:38:30.825609+00:00",
+          "started_at": "2026-12-01T13:38:41.716494+00:00",
+          "completed_at": "2026-12-01T13:39:19.957399+00:00",
           "ok": true,
           "info": {
-            "enumerated": 1311,
-            "enumerated_raw": 1311,
-            "advertised": 1311,
+            "enumerated": 1310,
+            "enumerated_raw": 1310,
+            "advertised": 1310,
             "details_read": 54,
             "kept": 9,
             "method": "employer Oracle search + full requisition detail resource"
@@ -4519,22 +4507,12 @@
           }
         }
       },
-      "snapshot_at": "2026-12-01T12:37:53.613644+00:00",
-      "completed_at": "2026-12-01T12:38:30.825609+00:00",
+      "snapshot_at": "2026-12-01T13:38:41.716494+00:00",
+      "completed_at": "2026-12-01T13:39:19.957399+00:00",
       "snapshot_route": "cloud"
     }
   },
   "runs": [
-    {
-      "id": "656ec6e1-2a36-4f48-9e3c-b91b6f7343e3",
-      "route": "mac",
-      "started_at": "2026-11-24T17:21:55.596398+00:00",
-      "completed_at": "2026-11-24T17:22:57.987807+00:00",
-      "trigger": "mac_launchd",
-      "firms_attempted": 2,
-      "firms_succeeded": 1,
-      "firms_failed": 1
-    },
     {
       "id": "45455163287",
       "route": "cloud",
@@ -7250,7 +7228,19 @@
       "firms_attempted": 2,
       "firms_succeeded": 1,
       "firms_failed": 1
+    },
+    {
+      "id": "46657612877",
+      "route": "cloud",
+      "started_at": "2026-12-01T13:34:43.025972+00:00",
+      "completed_at": "2026-12-01T13:39:19.960722+00:00",
+      "trigger": "cloud_clock",
+      "firms_attempted": 39,
+      "firms_succeeded": 36,
+      "firms_failed": 3,
+      "timer_run_id": "46647300613",
+      "timer_fired_at": "2026-12-01T13:33:34.415299+00:00"
     }
   ],
-  "published_at": "2026-12-01T13:34:59.524575+00:00"
+  "published_at": "2026-12-01T13:39:22.840803+00:00"
 }
