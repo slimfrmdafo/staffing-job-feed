@@ -2073,8 +2073,8 @@
         "mac": {
           "firm": "Lowe's",
           "route": "mac",
-          "started_at": "2026-12-01T20:21:34.565922+00:00",
-          "completed_at": "2026-12-01T20:22:19.815426+00:00",
+          "started_at": "2026-12-01T21:27:59.086196+00:00",
+          "completed_at": "2026-12-01T21:28:39.443033+00:00",
           "ok": false,
           "error": "CollectionError: Employer full JobPosting missing: https://talent.lowes.com/us/en/job/JR-02711136"
         }
@@ -4248,15 +4248,27 @@
         "mac": {
           "firm": "Pepsi Bottling Ventures",
           "route": "mac",
-          "started_at": "2026-12-01T20:21:34.568532+00:00",
-          "completed_at": "2026-12-01T20:21:45.515878+00:00",
-          "ok": false,
-          "error": "CollectionError: Workday site configuration missing"
+          "started_at": "2026-12-01T21:27:59.087749+00:00",
+          "completed_at": "2026-12-01T21:28:09.998692+00:00",
+          "ok": true,
+          "info": {
+            "enumerated": 144,
+            "enumerated_raw": 147,
+            "advertised": 147,
+            "location_partitions": 0,
+            "partition_advertised_counts": [],
+            "unpublished_index_ids": [],
+            "details_read": 1,
+            "closed_during_pull": 0,
+            "kept": 0,
+            "method": "ordinary browser + first-party full posting endpoint",
+            "scope_facets": {}
+          }
         }
       },
-      "snapshot_at": "2026-11-30T17:34:19.368890+00:00",
-      "completed_at": "2026-11-30T17:34:25.922745+00:00",
-      "snapshot_route": "cloud"
+      "snapshot_at": "2026-12-01T21:27:59.087749+00:00",
+      "completed_at": "2026-12-01T21:28:09.998692+00:00",
+      "snapshot_route": "mac"
     },
     "North Carolina State Government": {
       "rows": [
@@ -4604,18 +4616,6 @@
     }
   },
   "runs": [
-    {
-      "id": "45506590125",
-      "route": "cloud",
-      "started_at": "2026-11-24T23:03:53.608817+00:00",
-      "completed_at": "2026-11-24T23:08:59.424556+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 39,
-      "firms_succeeded": 39,
-      "firms_failed": 0,
-      "timer_run_id": "45497168054",
-      "timer_fired_at": "2026-11-24T23:03:27.696847+00:00"
-    },
     {
       "id": "0f9aaf6c-f423-4ab7-9e2e-4def75e57896",
       "route": "mac",
@@ -7335,7 +7335,17 @@
       "firms_failed": 2,
       "timer_run_id": "46727925154",
       "timer_fired_at": "2026-12-01T20:35:03.046286+00:00"
+    },
+    {
+      "id": "2c8f7e0a-3d5f-4ec5-8f98-f12d5716df2c",
+      "route": "mac",
+      "started_at": "2026-12-01T21:27:57.005850+00:00",
+      "completed_at": "2026-12-01T21:28:39.502282+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 2,
+      "firms_succeeded": 1,
+      "firms_failed": 1
     }
   ],
-  "published_at": "2026-12-01T20:43:45.225818+00:00"
+  "published_at": "2026-12-01T21:28:40.903751+00:00"
 }
