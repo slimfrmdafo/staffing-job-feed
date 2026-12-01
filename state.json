@@ -5911,8 +5911,8 @@
           "error": "1/13 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006450015/Senior-Project-Manager",
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-01T03:59:27.857143+00:00",
-          "completed_at": "2026-12-01T03:59:35.652826+00:00"
+          "started_at": "2026-12-01T04:56:10.447089+00:00",
+          "completed_at": "2026-12-01T04:56:22.767526+00:00"
         }
       },
       "snapshot_at": "2026-11-30T23:59:54.259867+00:00",
@@ -7090,19 +7090,19 @@
         "mac": {
           "ok": true,
           "info": {
-            "enumerated": 2093,
-            "details_read": 169,
-            "kept": 55
+            "enumerated": 2036,
+            "details_read": 168,
+            "kept": 51
           },
           "firm": "Judge Group",
           "route": "mac",
-          "started_at": "2026-11-27T14:56:10.718973+00:00",
-          "completed_at": "2026-11-27T14:57:58.690256+00:00"
+          "started_at": "2026-12-01T04:56:10.448115+00:00",
+          "completed_at": "2026-12-01T04:57:59.451060+00:00"
         }
       },
-      "snapshot_at": "2026-12-01T03:00:41.438331+00:00",
-      "completed_at": "2026-12-01T03:02:07.621431+00:00",
-      "snapshot_route": "cloud"
+      "snapshot_at": "2026-12-01T04:56:10.448115+00:00",
+      "completed_at": "2026-12-01T04:57:59.451060+00:00",
+      "snapshot_route": "mac"
     },
     "Brooksource": {
       "rows": [
@@ -9199,11 +9199,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "HTTPSConnectionPool(host='www.experis.com', port=443): Read timed out. (read timeout=90)",
+          "error": "500 Server Error: Internal Server Error for url: https://www.experis.com/api/services/Jobs/searchjobs",
           "firm": "Experis/Manpower",
           "route": "mac",
-          "started_at": "2026-12-01T03:59:27.864695+00:00",
-          "completed_at": "2026-12-01T04:10:43.388482+00:00"
+          "started_at": "2026-12-01T04:56:10.450582+00:00",
+          "completed_at": "2026-12-01T04:59:42.747765+00:00"
         }
       },
       "snapshot_at": "2026-11-30T21:00:25.849021+00:00",
@@ -9306,8 +9306,8 @@
           "error": "Vaco pagination repeated",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-01T03:59:27.865523+00:00",
-          "completed_at": "2026-12-01T03:59:30.082689+00:00"
+          "started_at": "2026-12-01T04:56:10.452570+00:00",
+          "completed_at": "2026-12-01T04:56:13.094005+00:00"
         }
       },
       "snapshot_at": "2026-12-01T02:08:23.717976+00:00",
@@ -9702,8 +9702,8 @@
           "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-01T03:59:27.886407+00:00",
-          "completed_at": "2026-12-01T04:15:47.904016+00:00"
+          "started_at": "2026-12-01T04:56:13.094768+00:00",
+          "completed_at": "2026-12-01T05:03:01.983578+00:00"
         }
       }
     },
@@ -9942,18 +9942,6 @@
     }
   },
   "runs": [
-    {
-      "id": "45569143898",
-      "route": "cloud",
-      "started_at": "2026-11-25T07:34:16.383341+00:00",
-      "completed_at": "2026-11-25T07:45:07.187638+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 19,
-      "firms_succeeded": 16,
-      "firms_failed": 3,
-      "timer_run_id": "45561531640",
-      "timer_fired_at": "2026-11-25T07:34:01.784980+00:00"
-    },
     {
       "id": "a43acb80-5077-442a-8223-4d3e3a2f5358",
       "route": "mac",
@@ -12623,7 +12611,17 @@
       "firms_attempted": 4,
       "firms_succeeded": 0,
       "firms_failed": 4
+    },
+    {
+      "id": "64f2eb04-7524-4198-8800-918826df9d37",
+      "route": "mac",
+      "started_at": "2026-12-01T04:56:08.555366+00:00",
+      "completed_at": "2026-12-01T05:03:02.000582+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 5,
+      "firms_succeeded": 1,
+      "firms_failed": 4
     }
   ],
-  "published_at": "2026-12-01T04:15:49.321816+00:00"
+  "published_at": "2026-12-01T05:03:03.488043+00:00"
 }
