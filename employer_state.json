@@ -2051,18 +2051,10 @@
         "mac": {
           "firm": "Lowe's",
           "route": "mac",
-          "started_at": "2026-12-01T13:34:34.096825+00:00",
-          "completed_at": "2026-12-01T13:34:58.414137+00:00",
-          "ok": true,
-          "info": {
-            "enumerated": 4530,
-            "enumerated_raw": 4530,
-            "advertised": 4530,
-            "details_read": 14,
-            "kept": 8,
-            "method": "employer current search widget + canonical full detail pages",
-            "known_missing_details_rechecked": 0
-          }
+          "started_at": "2026-12-01T18:47:17.676246+00:00",
+          "completed_at": "2026-12-01T18:52:29.743769+00:00",
+          "ok": false,
+          "error": "CollectionError: Employer full JobPosting missing: https://talent.lowes.com/us/en/job/JR-02711136"
         }
       },
       "snapshot_at": "2026-12-01T14:34:33.480334+00:00",
@@ -2650,26 +2642,10 @@
         "mac": {
           "firm": "The Hartford",
           "route": "mac",
-          "started_at": "2026-11-24T18:23:09.069855+00:00",
-          "completed_at": "2026-11-24T18:23:21.654027+00:00",
-          "ok": true,
-          "info": {
-            "enumerated": 135,
-            "enumerated_raw": 135,
-            "advertised": 135,
-            "location_partitions": 0,
-            "partition_advertised_counts": [],
-            "unpublished_index_ids": [],
-            "details_read": 7,
-            "closed_during_pull": 0,
-            "kept": 1,
-            "method": "ordinary browser + first-party full posting endpoint",
-            "scope_facets": {
-              "locationCountry": [
-                "bc33aa3152ec42d4995f4791a106ed09"
-              ]
-            }
-          }
+          "started_at": "2026-12-01T18:47:17.678434+00:00",
+          "completed_at": "2026-12-01T18:47:43.467147+00:00",
+          "ok": false,
+          "error": "CollectionError: Workday search ID/path missing: {'bulletFields': ['R2627499', '0']}"
         }
       },
       "snapshot_at": "2026-12-01T17:36:23.288239+00:00",
@@ -4230,8 +4206,8 @@
         "mac": {
           "firm": "Pepsi Bottling Ventures",
           "route": "mac",
-          "started_at": "2026-12-01T14:35:10.471469+00:00",
-          "completed_at": "2026-12-01T14:35:17.345654+00:00",
+          "started_at": "2026-12-01T18:47:17.679464+00:00",
+          "completed_at": "2026-12-01T18:47:37.008590+00:00",
           "ok": false,
           "error": "CollectionError: Workday site configuration missing"
         }
@@ -4586,18 +4562,6 @@
     }
   },
   "runs": [
-    {
-      "id": "45487087439",
-      "route": "cloud",
-      "started_at": "2026-11-24T21:03:32.705099+00:00",
-      "completed_at": "2026-11-24T21:08:42.610489+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 39,
-      "firms_succeeded": 38,
-      "firms_failed": 1,
-      "timer_run_id": "45476620653",
-      "timer_fired_at": "2026-11-24T21:03:03.791989+00:00"
-    },
     {
       "id": "d704b955-3ea6-418a-aa3d-063cd04c6758",
       "route": "mac",
@@ -7317,7 +7281,17 @@
       "firms_failed": 3,
       "timer_run_id": "46704732432",
       "timer_fired_at": "2026-12-01T18:34:40.695949+00:00"
+    },
+    {
+      "id": "87b5ec2c-844c-4b57-800f-3552c4cbd0ae",
+      "route": "mac",
+      "started_at": "2026-12-01T18:47:14.914469+00:00",
+      "completed_at": "2026-12-01T18:52:29.745444+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 3,
+      "firms_succeeded": 0,
+      "firms_failed": 3
     }
   ],
-  "published_at": "2026-12-01T18:40:17.843205+00:00"
+  "published_at": "2026-12-01T18:52:32.386086+00:00"
 }
