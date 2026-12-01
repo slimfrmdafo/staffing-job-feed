@@ -1,5 +1,5 @@
 Employer job feed
-Published UTC: 2026-12-01T09:38:17.612170+00:00
+Published UTC: 2026-12-01T09:55:31.677852+00:00
 Repository: https://github.com/slimfrmdafo/staffing-job-feed
 Feed: https://raw.githubusercontent.com/slimfrmdafo/staffing-job-feed/feed/employer_jobs.csv
 Priority employers are attempted on every cloud run. Mac retries only employers whose latest cloud attempt failed.
@@ -20,7 +20,7 @@ Duke Energy: listings=3 runners=cloud snapshot_runner=cloud last_success=2026-12
   mac (historical; newer cloud pull recovered): OK at 2026-11-24T05:15:59.089702+00:00 {'enumerated': 66, 'enumerated_raw': 66, 'advertised': 66, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 9, 'closed_during_pull': 0, 'kept': 7, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
 Lowe's: listings=8 runners=cloud+mac snapshot_runner=cloud last_success=2026-11-30T22:31:39.479755+00:00
   cloud: FAILED at 2026-12-01T09:34:05.609141+00:00 CollectionError: Employer full JobPosting missing: https://talent.lowes.com/us/en/job/JR-02722303
-  mac: FAILED at 2026-12-01T08:37:23.327610+00:00 CollectionError: Employer full JobPosting missing: https://talent.lowes.com/us/en/job/JR-02722303
+  mac: FAILED at 2026-12-01T09:55:30.431810+00:00 CollectionError: Employer full JobPosting missing: https://talent.lowes.com/us/en/job/JR-02722303
 Ally Financial: listings=3 runners=cloud snapshot_runner=cloud last_success=2026-12-01T09:34:11.905431+00:00
   cloud: OK at 2026-12-01T09:34:11.905431+00:00 {'enumerated': 72, 'enumerated_raw': 72, 'advertised': 72, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 6, 'closed_during_pull': 0, 'kept': 3, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'locationCountry': ['bc33aa3152ec42d4995f4791a106ed09']}}
 TIAA: listings=3 runners=cloud snapshot_runner=cloud last_success=2026-12-01T09:34:19.564868+00:00
@@ -92,7 +92,7 @@ Comporium: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-0
   cloud: OK at 2026-12-01T09:37:19.045210+00:00 {'enumerated': 2, 'enumerated_raw': 2, 'advertised': 2, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 0, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
 Pepsi Bottling Ventures: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-11-30T17:34:25.922745+00:00
   cloud: FAILED at 2026-12-01T09:37:18.033218+00:00 CollectionError: Workday site configuration missing
-  mac: FAILED at 2026-12-01T08:37:05.622608+00:00 CollectionError: Workday site configuration missing
+  mac: FAILED at 2026-12-01T09:55:15.163610+00:00 CollectionError: Workday site configuration missing
 North Carolina State Government: listings=1 runners=cloud snapshot_runner=cloud last_success=2026-12-01T09:37:42.139998+00:00
   cloud: OK at 2026-12-01T09:37:42.139998+00:00 {'enumerated': 695, 'enumerated_raw': 695, 'advertised': 695, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 16, 'closed_during_pull': 0, 'kept': 1, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
 Charlotte Douglas International Airport: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-01T09:37:23.914890+00:00
@@ -107,7 +107,6 @@ TOTAL listings=140 posted_contacts=1
 Unknown optional fields remain empty. All included listings use full posting details.
 
 Recent run receipts:
-{"completed_at": "2026-12-01T04:37:39.277028+00:00", "firms_attempted": 39, "firms_failed": 2, "firms_succeeded": 37, "id": "46576390831", "route": "cloud", "started_at": "2026-12-01T04:32:53.700583+00:00", "timer_fired_at": "2026-12-01T04:31:45.173302+00:00", "timer_run_id": "46569165095", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-01T04:42:51.891977+00:00", "firms_attempted": 2, "firms_failed": 2, "firms_succeeded": 0, "id": "c7505d9b-9a69-4ac1-bdc6-6ae1485753d2", "route": "mac", "started_at": "2026-12-01T04:42:28.315331+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-12-01T05:37:27.225632+00:00", "firms_attempted": 39, "firms_failed": 2, "firms_succeeded": 37, "id": "46583651538", "route": "cloud", "started_at": "2026-12-01T05:32:36.436868+00:00", "timer_fired_at": "2026-12-01T05:32:01.629760+00:00", "timer_run_id": "46576388184", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-01T06:14:34.359820+00:00", "firms_attempted": 2, "firms_failed": 2, "firms_succeeded": 0, "id": "dc84b406-9816-4c30-b2cb-44c17feb152c", "route": "mac", "started_at": "2026-12-01T06:14:10.392070+00:00", "trigger": "mac_launchd"}
@@ -117,3 +116,4 @@ Recent run receipts:
 {"completed_at": "2026-12-01T08:37:43.806564+00:00", "firms_attempted": 39, "firms_failed": 2, "firms_succeeded": 37, "id": "46607907465", "route": "cloud", "started_at": "2026-12-01T08:33:09.761120+00:00", "timer_fired_at": "2026-12-01T08:32:36.083904+00:00", "timer_run_id": "46599186228", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-01T08:38:24.579334+00:00", "firms_attempted": 3, "firms_failed": 2, "firms_succeeded": 1, "id": "ebe851f3-5bda-43e6-b994-58c80f08a6e1", "route": "mac", "started_at": "2026-12-01T08:36:57.979286+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-12-01T09:38:16.388837+00:00", "firms_attempted": 39, "firms_failed": 2, "firms_succeeded": 37, "id": "46617555339", "route": "cloud", "started_at": "2026-12-01T09:33:45.502220+00:00", "timer_fired_at": "2026-12-01T09:32:52.543841+00:00", "timer_run_id": "46607904297", "trigger": "cloud_clock"}
+{"completed_at": "2026-12-01T09:55:30.467558+00:00", "firms_attempted": 2, "firms_failed": 2, "firms_succeeded": 0, "id": "77c4a0fd-0cf5-4690-8d45-e05eac1d0f96", "route": "mac", "started_at": "2026-12-01T09:55:07.379115+00:00", "trigger": "mac_launchd"}
