@@ -5979,11 +5979,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "1/11 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006462606/Project-Manager",
+          "error": "1/10 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006462606/Project-Manager",
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-05T00:56:10.884612+00:00",
-          "completed_at": "2026-12-05T00:56:19.788597+00:00"
+          "started_at": "2026-12-05T01:56:11.035400+00:00",
+          "completed_at": "2026-12-05T01:56:19.266823+00:00"
         }
       },
       "snapshot_at": "2026-12-04T21:20:51.081463+00:00",
@@ -9424,20 +9424,20 @@
         "mac": {
           "ok": true,
           "info": {
-            "enumerated": 640,
-            "details_read": 36,
-            "kept": 1,
+            "enumerated": 643,
+            "details_read": 35,
+            "kept": 2,
             "browser_used": false
           },
           "firm": "Addison Group",
           "route": "mac",
-          "started_at": "2026-12-04T15:56:10.305819+00:00",
-          "completed_at": "2026-12-04T15:57:00.144637+00:00"
+          "started_at": "2026-12-05T01:56:11.036925+00:00",
+          "completed_at": "2026-12-05T01:57:03.872331+00:00"
         }
       },
-      "snapshot_at": "2026-12-05T00:22:37.702733+00:00",
-      "completed_at": "2026-12-05T00:23:20.882864+00:00",
-      "snapshot_route": "cloud"
+      "snapshot_at": "2026-12-05T01:56:11.036925+00:00",
+      "completed_at": "2026-12-05T01:57:03.872331+00:00",
+      "snapshot_route": "mac"
     },
     "Vaco": {
       "rows": [
@@ -9474,17 +9474,22 @@
           "completed_at": "2026-12-05T01:23:07.787908+00:00"
         },
         "mac": {
-          "ok": false,
-          "error": "Vaco pagination repeated",
+          "ok": true,
+          "info": {
+            "candidates": 58,
+            "details_read": 58,
+            "kept": 1,
+            "enumerated": 1427
+          },
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-05T00:56:10.886374+00:00",
-          "completed_at": "2026-12-05T00:56:20.302440+00:00"
+          "started_at": "2026-12-05T01:56:11.038025+00:00",
+          "completed_at": "2026-12-05T01:57:30.939175+00:00"
         }
       },
-      "snapshot_at": "2026-12-04T23:22:43.301869+00:00",
-      "completed_at": "2026-12-04T23:22:49.314360+00:00",
-      "snapshot_route": "cloud"
+      "snapshot_at": "2026-12-05T01:56:11.038025+00:00",
+      "completed_at": "2026-12-05T01:57:30.939175+00:00",
+      "snapshot_route": "mac"
     },
     "The Select Group": {
       "rows": [],
@@ -9967,8 +9972,8 @@
           "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-05T00:56:10.887755+00:00",
-          "completed_at": "2026-12-05T01:03:14.474627+00:00"
+          "started_at": "2026-12-05T01:56:11.039638+00:00",
+          "completed_at": "2026-12-05T02:03:52.987520+00:00"
         }
       }
     },
@@ -10224,18 +10229,6 @@
     }
   },
   "runs": [
-    {
-      "id": "46264546521",
-      "route": "cloud",
-      "started_at": "2026-11-29T12:52:56.993879+00:00",
-      "completed_at": "2026-11-29T13:04:12.582540+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 19,
-      "firms_succeeded": 18,
-      "firms_failed": 1,
-      "timer_run_id": "46259387410",
-      "timer_fired_at": "2026-11-29T12:52:45.218139+00:00"
-    },
     {
       "id": "7d82bec2-5eb7-4fcb-96ab-013f397e5126",
       "route": "mac",
@@ -12889,7 +12882,17 @@
       "firms_failed": 4,
       "timer_run_id": "47453629853",
       "timer_fired_at": "2026-12-05T01:20:32.188614+00:00"
+    },
+    {
+      "id": "f14605b3-cd7f-4d9d-8d22-14070c624a0a",
+      "route": "mac",
+      "started_at": "2026-12-05T01:56:08.880222+00:00",
+      "completed_at": "2026-12-05T02:03:53.007947+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 4,
+      "firms_succeeded": 2,
+      "firms_failed": 2
     }
   ],
-  "published_at": "2026-12-05T01:28:02.147773+00:00"
+  "published_at": "2026-12-05T02:03:54.335430+00:00"
 }
