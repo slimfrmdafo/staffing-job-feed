@@ -5145,17 +5145,12 @@
           "completed_at": "2026-12-08T01:34:57.009454+00:00"
         },
         "mac": {
-          "ok": true,
-          "info": {
-            "candidates": 323,
-            "details_read": 323,
-            "kept": 95,
-            "enumerated": 2208
-          },
+          "ok": false,
+          "error": "Apex search returned no enumerable listings; preserving prior snapshot",
           "firm": "Apex Systems",
           "route": "mac",
-          "started_at": "2026-12-07T23:56:09.801690+00:00",
-          "completed_at": "2026-12-08T00:03:21.958159+00:00"
+          "started_at": "2026-12-08T01:56:25.006956+00:00",
+          "completed_at": "2026-12-08T01:56:33.950523+00:00"
         }
       },
       "snapshot_at": "2026-12-08T00:34:32.333017+00:00",
@@ -5828,8 +5823,8 @@
           "error": "1/7 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006462606/Project-Manager",
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-08T00:56:10.830024+00:00",
-          "completed_at": "2026-12-08T00:56:18.496473+00:00"
+          "started_at": "2026-12-08T01:56:25.007473+00:00",
+          "completed_at": "2026-12-08T01:56:39.831205+00:00"
         }
       },
       "snapshot_at": "2026-12-04T21:20:51.081463+00:00",
@@ -9168,8 +9163,8 @@
           "error": "Vaco search unexpectedly empty",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-08T00:56:10.831104+00:00",
-          "completed_at": "2026-12-08T00:56:11.773741+00:00"
+          "started_at": "2026-12-08T01:56:25.012893+00:00",
+          "completed_at": "2026-12-08T01:56:33.900150+00:00"
         }
       },
       "snapshot_at": "2026-12-07T22:37:06.315642+00:00",
@@ -9630,8 +9625,8 @@
           "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-08T00:56:10.835462+00:00",
-          "completed_at": "2026-12-08T01:04:28.665184+00:00"
+          "started_at": "2026-12-08T01:56:25.026378+00:00",
+          "completed_at": "2026-12-08T02:09:34.704173+00:00"
         }
       }
     },
@@ -9892,18 +9887,6 @@
     }
   },
   "runs": [
-    {
-      "id": "47009198923",
-      "route": "cloud",
-      "started_at": "2026-12-03T01:09:43.641086+00:00",
-      "completed_at": "2026-12-03T01:19:33.838029+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 19,
-      "firms_succeeded": 15,
-      "firms_failed": 4,
-      "timer_run_id": "47000891376",
-      "timer_fired_at": "2026-12-03T01:09:32.726202+00:00"
-    },
     {
       "id": "aebbb0fa-ebd5-49bb-9f6c-7becbebcceb7",
       "route": "mac",
@@ -12533,7 +12516,17 @@
       "firms_failed": 4,
       "timer_run_id": "47954933789",
       "timer_fired_at": "2026-12-08T01:34:32.179475+00:00"
+    },
+    {
+      "id": "e27c6039-902a-4d92-b4e0-694d111c6cd6",
+      "route": "mac",
+      "started_at": "2026-12-08T01:56:22.667988+00:00",
+      "completed_at": "2026-12-08T02:09:34.726455+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 4,
+      "firms_succeeded": 0,
+      "firms_failed": 4
     }
   ],
-  "published_at": "2026-12-08T01:43:16.293324+00:00"
+  "published_at": "2026-12-08T02:09:41.995855+00:00"
 }
