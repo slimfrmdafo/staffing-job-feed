@@ -5979,11 +5979,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "2/8 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467191/Custody-Operations-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006462606/Project-Manager",
+          "error": "3/9 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467191/Custody-Operations-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467554/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006462606/Project-Manager",
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-08T15:56:10.966363+00:00",
-          "completed_at": "2026-12-08T15:56:15.559543+00:00"
+          "started_at": "2026-12-08T16:56:11.022081+00:00",
+          "completed_at": "2026-12-08T16:56:16.052589+00:00"
         }
       },
       "snapshot_at": "2026-12-04T21:20:51.081463+00:00",
@@ -9270,20 +9270,20 @@
         "mac": {
           "ok": true,
           "info": {
-            "enumerated": 643,
-            "details_read": 35,
+            "enumerated": 656,
+            "details_read": 34,
             "kept": 2,
             "browser_used": false
           },
           "firm": "Addison Group",
           "route": "mac",
-          "started_at": "2026-12-07T08:56:11.264941+00:00",
-          "completed_at": "2026-12-07T08:57:15.864956+00:00"
+          "started_at": "2026-12-08T16:56:11.022671+00:00",
+          "completed_at": "2026-12-08T16:57:13.831637+00:00"
         }
       },
-      "snapshot_at": "2026-12-08T15:39:34.048526+00:00",
-      "completed_at": "2026-12-08T15:40:13.059324+00:00",
-      "snapshot_route": "cloud"
+      "snapshot_at": "2026-12-08T16:56:11.022671+00:00",
+      "completed_at": "2026-12-08T16:57:13.831637+00:00",
+      "snapshot_route": "mac"
     },
     "Vaco": {
       "rows": [
@@ -9324,8 +9324,8 @@
           "error": "HTTP 404: https://jobs.vaco.com/home",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-08T15:56:10.966924+00:00",
-          "completed_at": "2026-12-08T15:56:11.300217+00:00"
+          "started_at": "2026-12-08T16:56:11.023501+00:00",
+          "completed_at": "2026-12-08T16:56:11.409263+00:00"
         }
       },
       "snapshot_at": "2026-12-07T22:37:06.315642+00:00",
@@ -9776,11 +9776,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "Collabera browser HTTP 504",
+          "error": "Collabera incomplete search count",
           "firm": "Collabera",
           "route": "mac",
-          "started_at": "2026-12-08T00:56:10.833831+00:00",
-          "completed_at": "2026-12-08T00:57:06.296284+00:00"
+          "started_at": "2026-12-08T16:56:11.025072+00:00",
+          "completed_at": "2026-12-08T16:59:35.648402+00:00"
         }
       },
       "snapshot_at": "2026-12-08T15:40:13.059394+00:00",
@@ -9803,8 +9803,8 @@
           "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-08T15:56:10.968212+00:00",
-          "completed_at": "2026-12-08T16:07:23.351461+00:00"
+          "started_at": "2026-12-08T16:56:11.410782+00:00",
+          "completed_at": "2026-12-08T17:04:42.721264+00:00"
         }
       }
     },
@@ -10065,18 +10065,6 @@
     }
   },
   "runs": [
-    {
-      "id": "47147907851",
-      "route": "cloud",
-      "started_at": "2026-12-03T16:13:16.883583+00:00",
-      "completed_at": "2026-12-03T16:24:00.204225+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 19,
-      "firms_succeeded": 15,
-      "firms_failed": 4,
-      "timer_run_id": "47135793446",
-      "timer_fired_at": "2026-12-03T16:12:55.229931+00:00"
-    },
     {
       "id": "4a64e3ac-e66a-4354-bc83-d3695953bbef",
       "route": "mac",
@@ -12706,7 +12694,17 @@
       "firms_failed": 5,
       "timer_run_id": "48095809990",
       "timer_fired_at": "2026-12-08T16:37:29.845766+00:00"
+    },
+    {
+      "id": "7359d314-5f1f-4943-8dbf-db72fb255d37",
+      "route": "mac",
+      "started_at": "2026-12-08T16:56:08.507925+00:00",
+      "completed_at": "2026-12-08T17:04:42.748843+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 5,
+      "firms_succeeded": 1,
+      "firms_failed": 4
     }
   ],
-  "published_at": "2026-12-08T16:42:51.507108+00:00"
+  "published_at": "2026-12-08T17:04:44.743540+00:00"
 }
