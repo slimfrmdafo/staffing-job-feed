@@ -5281,8 +5281,8 @@
           "error": "HTTPSConnectionPool(host='www.apexsystems.com', port=443): Max retries exceeded with url: /search-results-usa (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.apexsystems.com'. (_ssl.c:1081)\")))",
           "firm": "Apex Systems",
           "route": "mac",
-          "started_at": "2026-12-08T22:56:10.581143+00:00",
-          "completed_at": "2026-12-08T22:56:18.259573+00:00"
+          "started_at": "2026-12-08T23:56:11.302676+00:00",
+          "completed_at": "2026-12-08T23:56:19.108859+00:00"
         }
       },
       "snapshot_at": "2026-12-08T16:37:43.489375+00:00",
@@ -6084,11 +6084,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "3/9 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467191/Custody-Operations-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467554/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006462606/Project-Manager",
+          "error": "3/10 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467191/Custody-Operations-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467554/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006462606/Project-Manager",
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-08T22:56:10.581784+00:00",
-          "completed_at": "2026-12-08T22:56:15.664492+00:00"
+          "started_at": "2026-12-08T23:56:11.304788+00:00",
+          "completed_at": "2026-12-08T23:56:16.381498+00:00"
         }
       },
       "snapshot_at": "2026-12-04T21:20:51.081463+00:00",
@@ -9417,19 +9417,12 @@
           "completed_at": "2026-12-08T23:44:53.130513+00:00"
         },
         "mac": {
-          "ok": true,
-          "info": {
-            "candidates": 296,
-            "details_read": 296,
-            "kept": 49,
-            "enumerated": 2321,
-            "enumerated_raw": 2321,
-            "advertised": 2321
-          },
+          "ok": false,
+          "error": "8/299 detail pages failed: Full JobPosting data missing: https://www.experis.com/en/job/401400/loan-iq-business-analyst-dallas-or-charlotte-; Full JobPosting data missing: https://www.experis.com/en/job/408559/agile-business-analystpo-; Full JobPosting data missing: https://www.experis.com/en/job/409235/senior-project-manager-solar-",
           "firm": "Experis/Manpower",
           "route": "mac",
-          "started_at": "2026-12-08T17:56:10.321596+00:00",
-          "completed_at": "2026-12-08T17:59:23.324653+00:00"
+          "started_at": "2026-12-08T23:56:11.305949+00:00",
+          "completed_at": "2026-12-08T23:58:28.507490+00:00"
         }
       },
       "snapshot_at": "2026-12-08T22:39:59.023684+00:00",
@@ -9554,8 +9547,8 @@
           "error": "HTTP 404: https://jobs.vaco.com/home",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-08T22:56:10.585541+00:00",
-          "completed_at": "2026-12-08T22:56:10.859254+00:00"
+          "started_at": "2026-12-08T23:56:11.307279+00:00",
+          "completed_at": "2026-12-08T23:56:11.583890+00:00"
         }
       },
       "snapshot_at": "2026-12-07T22:37:06.315642+00:00",
@@ -10065,8 +10058,8 @@
           "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-08T22:56:15.664869+00:00",
-          "completed_at": "2026-12-08T23:03:03.546888+00:00"
+          "started_at": "2026-12-08T23:56:11.584326+00:00",
+          "completed_at": "2026-12-09T00:02:51.177113+00:00"
         }
       }
     },
@@ -10327,16 +10320,6 @@
     }
   },
   "runs": [
-    {
-      "id": "595c2ac3-46a2-4b51-9a29-1dcc98de7bf2",
-      "route": "mac",
-      "started_at": "2026-12-03T23:56:07.873523+00:00",
-      "completed_at": "2026-12-04T00:04:19.637628+00:00",
-      "trigger": "mac_launchd",
-      "firms_attempted": 3,
-      "firms_succeeded": 2,
-      "firms_failed": 1
-    },
     {
       "id": "47234571096",
       "route": "cloud",
@@ -12966,7 +12949,17 @@
       "firms_failed": 5,
       "timer_run_id": "48178608056",
       "timer_fired_at": "2026-12-08T23:39:04.309755+00:00"
+    },
+    {
+      "id": "dbb85477-5bf4-46dc-aecc-3b1e6a7e3fed",
+      "route": "mac",
+      "started_at": "2026-12-08T23:56:09.490032+00:00",
+      "completed_at": "2026-12-09T00:02:51.190761+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 5,
+      "firms_succeeded": 0,
+      "firms_failed": 5
     }
   ],
-  "published_at": "2026-12-08T23:46:12.706111+00:00"
+  "published_at": "2026-12-09T00:02:53.009332+00:00"
 }
