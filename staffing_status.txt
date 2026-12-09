@@ -1,5 +1,5 @@
 Staffing job feed
-Published UTC: 2026-12-09T12:50:13.629775+00:00
+Published UTC: 2026-12-09T13:23:45.919953+00:00
 Repository: https://github.com/slimfrmdafo/staffing-job-feed
 Feed: https://raw.githubusercontent.com/slimfrmdafo/staffing-job-feed/feed/staffing_jobs.csv
 Rows are replaced only after a complete successful newer snapshot for that firm.
@@ -17,7 +17,7 @@ TEKsystems: listings=21 contracts=21 runners=cloud snapshot_runner=cloud last_su
   cloud: OK at 2026-12-09T12:41:53.345728+00:00 {'candidates': 127, 'details_read': 127, 'kept': 21, 'enumerated': 2088}
 Apex Systems: listings=98 contracts=95 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-08T16:42:46.995881+00:00
   cloud: FAILED at 2026-12-09T12:41:42.520251+00:00 7/7 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3061566_usa/technical-program-manager-power-automate; Full JobPosting data missing: https://www.apexsystems.com/job/3061570_usa/project-management---project-coordinator-iv; Full JobPosting data missing: https://www.apexsystems.com/job/3061399_usa/technical-program-manager-wire-harness
-  mac: FAILED at 2026-12-09T07:56:10.345523+00:00 HTTPSConnectionPool(host='www.apexsystems.com', port=443): Max retries exceeded with url: /search-results-usa (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.apexsystems.com'. (_ssl.c:1081)")))
+  mac: FAILED at 2026-12-09T11:01:34.375558+00:00 HTTPSConnectionPool(host='www.apexsystems.com', port=443): Max retries exceeded with url: /search-results-usa (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.apexsystems.com'. (_ssl.c:1081)")))
 Kforce: listings=4 contracts=4 runners=cloud snapshot_runner=cloud last_success=2026-12-09T12:41:52.402634+00:00
   cloud: OK at 2026-12-09T12:41:52.402634+00:00 {'enumerated': 1064, 'details_read': 106, 'kept': 4}
 Randstad: listings=28 contracts=27 runners=cloud snapshot_runner=cloud last_success=2026-12-09T12:42:43.597337+00:00
@@ -25,7 +25,7 @@ Randstad: listings=28 contracts=27 runners=cloud snapshot_runner=cloud last_succ
   mac: OK at 2026-12-06T21:57:38.949978+00:00 {'candidates': 116, 'details_read': 116, 'kept': 27, 'enumerated': 2386}
 Aerotek: listings=0 contracts=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-04T21:21:02.589894+00:00
   cloud: FAILED at 2026-12-09T12:41:59.995779+00:00 4/11 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467191/Custody-Operations-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006469479/Operation-Sales-Manager; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467554/Inventory-Control-Specialist
-  mac: FAILED at 2026-12-09T07:56:13.174782+00:00 3/9 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467191/Custody-Operations-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467554/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006462606/Project-Manager
+  mac: FAILED at 2026-12-09T11:01:33.711562+00:00 4/11 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006469479/Operation-Sales-Manager; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467554/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006467191/Custody-Operations-Specialist
 Beacon Hill: listings=0 contracts=0 runners=cloud snapshot_runner=cloud last_success=2026-12-09T12:42:18.803934+00:00
   cloud: OK at 2026-12-09T12:42:18.803934+00:00 {'candidates': 31, 'details_read': 31, 'kept': 0, 'enumerated': 945}
   mac: FAILED at 2026-12-08T22:59:17.619349+00:00 HTTPSConnectionPool(host='bhsg.com', port=443): Read timed out. (read timeout=60)
@@ -45,7 +45,7 @@ Addison Group: listings=2 contracts=2 runners=cloud snapshot_runner=cloud last_s
   mac: OK at 2026-12-08T16:57:13.831637+00:00 {'enumerated': 656, 'details_read': 34, 'kept': 2, 'browser_used': False}
 Vaco: listings=1 contracts=1 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-07T22:37:38.447802+00:00
   cloud: FAILED at 2026-12-09T12:43:28.873444+00:00 HTTP 404: https://jobs.vaco.com/home
-  mac: FAILED at 2026-12-09T07:56:01.776594+00:00 HTTP 404: https://jobs.vaco.com/home
+  mac: FAILED at 2026-12-09T11:01:27.719146+00:00 HTTP 404: https://jobs.vaco.com/home
 The Select Group: listings=0 contracts=0 runners=cloud snapshot_runner=cloud last_success=2026-12-09T12:43:31.685492+00:00
   cloud: OK at 2026-12-09T12:43:31.685492+00:00 {'candidates': 1, 'details_read': 1, 'kept': 0, 'enumerated': 31}
 Signature Consultants: listings=4 contracts=1 runners=cloud snapshot_runner=cloud last_success=2026-12-09T12:44:06.077780+00:00
@@ -56,10 +56,7 @@ Collabera: listings=13 contracts=11 runners=cloud snapshot_runner=cloud last_suc
   mac: OK at 2026-12-08T23:02:53.913423+00:00 {'enumerated': 401, 'details_read': 65, 'kept': 13, 'browser_used': False}
 Mindlance: listings=0 contracts=0 runners=cloud+mac snapshot_runner=none last_success=never
   cloud: FAILED at 2026-12-09T12:44:18.322681+00:00 3/97 detail pages failed: Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=22991753&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=20581610&SearchString=&StatesString=
-  mac: FAILED at 2026-12-09T09:56:06.499966+00:00 Page.goto: net::ERR_NETWORK_CHANGED at https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=29712877&SearchString=&StatesString=
-Call log:
-  - navigating to "https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=29712877&SearchString=&StatesString=", waiting until "domcontentloaded"
-
+  mac: FAILED at 2026-12-09T13:23:42.861974+00:00 Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=
 Motion Recruitment: listings=10 contracts=7 runners=cloud snapshot_runner=cloud last_success=2026-12-09T12:44:30.357203+00:00
   cloud: OK at 2026-12-09T12:44:30.357203+00:00 {'candidates': 87, 'details_read': 87, 'kept': 10, 'enumerated': 762}
   mac: OK at 2026-12-07T01:57:03.330190+00:00 {'candidates': 90, 'details_read': 90, 'kept': 10, 'enumerated': 749}
@@ -69,7 +66,6 @@ METADATA posted_contacts=60 named_clients=1 required_certifications=10
 Blank optional fields mean the posting did not supply a usable explicit value. Posted contacts can be individuals or recruitment teams.
 
 Recent unattended runs:
-{"completed_at": "2026-12-09T06:49:51.805312+00:00", "firms_attempted": 19, "firms_failed": 4, "firms_succeeded": 15, "id": "48245599059", "route": "cloud", "started_at": "2026-12-09T06:40:32.974775+00:00", "timer_fired_at": "2026-12-09T06:40:22.353096+00:00", "timer_run_id": "48237761425", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-09T07:48:39.995522+00:00", "firms_attempted": 19, "firms_failed": 4, "firms_succeeded": 15, "id": "48254003551", "route": "cloud", "started_at": "2026-12-09T07:40:51.517163+00:00", "timer_fired_at": "2026-12-09T07:40:33.104593+00:00", "timer_run_id": "48245595191", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-09T08:48:29.276941+00:00", "firms_attempted": 19, "firms_failed": 4, "firms_succeeded": 15, "id": "48263137345", "route": "cloud", "started_at": "2026-12-09T08:40:53.878745+00:00", "timer_fired_at": "2026-12-09T08:40:43.185250+00:00", "timer_run_id": "48253999947", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-09T09:49:36.942365+00:00", "firms_attempted": 19, "firms_failed": 4, "firms_succeeded": 15, "id": "48273246817", "route": "cloud", "started_at": "2026-12-09T09:41:07.140912+00:00", "timer_fired_at": "2026-12-09T09:40:54.730342+00:00", "timer_run_id": "48263133190", "trigger": "cloud_clock"}
@@ -77,3 +73,4 @@ Recent unattended runs:
 {"completed_at": "2026-12-09T10:48:22.535231+00:00", "firms_attempted": 19, "firms_failed": 4, "firms_succeeded": 15, "id": "48283658543", "route": "cloud", "started_at": "2026-12-09T10:41:18.312035+00:00", "timer_fired_at": "2026-12-09T10:41:05.764387+00:00", "timer_run_id": "48273243485", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-09T11:49:36.821347+00:00", "firms_attempted": 19, "firms_failed": 4, "firms_succeeded": 15, "id": "48293914026", "route": "cloud", "started_at": "2026-12-09T11:41:27.031761+00:00", "timer_fired_at": "2026-12-09T11:41:15.824445+00:00", "timer_run_id": "48283654612", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-09T12:50:11.984638+00:00", "firms_attempted": 19, "firms_failed": 4, "firms_succeeded": 15, "id": "48304201801", "route": "cloud", "started_at": "2026-12-09T12:41:39.092095+00:00", "timer_fired_at": "2026-12-09T12:41:26.516487+00:00", "timer_run_id": "48293910621", "trigger": "cloud_clock"}
+{"completed_at": "2026-12-09T13:23:42.885131+00:00", "firms_attempted": 4, "firms_failed": 4, "firms_succeeded": 0, "id": "87ea9736-eecc-4973-bd60-a89852a3d979", "route": "mac", "started_at": "2026-12-09T11:01:21.907242+00:00", "trigger": "mac_launchd"}
