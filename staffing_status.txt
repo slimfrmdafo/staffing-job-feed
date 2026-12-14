@@ -1,5 +1,5 @@
 Staffing job feed
-Published UTC: 2026-12-14T19:09:29.914677+00:00
+Published UTC: 2026-12-14T20:01:56.675785+00:00
 Repository: https://github.com/slimfrmdafo/staffing-job-feed
 Feed: https://raw.githubusercontent.com/slimfrmdafo/staffing-job-feed/feed/staffing_jobs.csv
 Rows are replaced only after a complete successful newer snapshot for that firm.
@@ -7,9 +7,9 @@ Unavailable firms retain their last successful snapshot. Zero matching rows is a
 Cloud tries all firms hourly. Mac also tries firms whose latest cloud attempt failed.
 Contract counts include contract-to-hire.
 
-Robert Half: listings=26 contracts=20 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-14T18:06:40.880358+00:00
+Robert Half: listings=28 contracts=21 runners=cloud+mac snapshot_runner=mac last_success=2026-12-14T19:57:56.716929+00:00
   cloud: FAILED at 2026-12-14T19:07:21.487653+00:00 1/173 detail pages failed: Full JobPosting data missing: https://www.roberthalf.com/us/en/job/palo-alto-ca/program-manager/04720-0013542182-usen
-  mac: OK at 2026-12-14T17:08:02.692886+00:00 {'candidates': 171, 'details_read': 171, 'kept': 26, 'search_pages': 66}
+  mac: OK at 2026-12-14T19:57:56.716929+00:00 {'candidates': 174, 'details_read': 174, 'kept': 28, 'search_pages': 67}
 Insight Global: listings=86 contracts=76 runners=cloud snapshot_runner=cloud last_success=2026-12-14T19:05:34.131624+00:00
   cloud: OK at 2026-12-14T19:05:34.131624+00:00 {'enumerated': 4615, 'enumerated_raw': 4639, 'advertised': 4639, 'details_read': 95, 'kept': 86}
   mac: OK at 2026-12-11T22:56:23.676755+00:00 {'enumerated': 4724, 'enumerated_raw': 4747, 'advertised': 4747, 'details_read': 93, 'kept': 83}
@@ -17,7 +17,7 @@ TEKsystems: listings=16 contracts=14 runners=cloud snapshot_runner=cloud last_su
   cloud: OK at 2026-12-14T19:05:25.271579+00:00 {'candidates': 88, 'details_read': 88, 'kept': 16, 'enumerated': 1970}
 Apex Systems: listings=98 contracts=95 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-08T16:42:46.995881+00:00
   cloud: FAILED at 2026-12-14T19:05:16.295812+00:00 2/2 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3060803_usa/nerc-compliance-engineer; Full JobPosting data missing: https://www.apexsystems.com/job/3061689_usa/sr-business-systems-analyst
-  mac: FAILED at 2026-12-14T18:56:13.255571+00:00 2/2 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3061689_usa/sr-business-systems-analyst; Full JobPosting data missing: https://www.apexsystems.com/job/3060803_usa/nerc-compliance-engineer
+  mac: FAILED at 2026-12-14T19:56:10.827229+00:00 2/2 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3061689_usa/sr-business-systems-analyst; Full JobPosting data missing: https://www.apexsystems.com/job/3060803_usa/nerc-compliance-engineer
 Kforce: listings=4 contracts=4 runners=cloud snapshot_runner=cloud last_success=2026-12-14T19:05:27.760992+00:00
   cloud: OK at 2026-12-14T19:05:27.760992+00:00 {'enumerated': 1203, 'details_read': 115, 'kept': 4}
 Randstad: listings=29 contracts=28 runners=cloud snapshot_runner=cloud last_success=2026-12-14T19:05:56.377764+00:00
@@ -45,7 +45,7 @@ Addison Group: listings=2 contracts=2 runners=cloud snapshot_runner=cloud last_s
   mac: OK at 2026-12-12T05:56:59.843676+00:00 {'enumerated': 647, 'details_read': 38, 'kept': 2, 'browser_used': False}
 Vaco: listings=1 contracts=1 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-07T22:37:38.447802+00:00
   cloud: FAILED at 2026-12-14T19:06:51.495497+00:00 HTTP 404: https://jobs.vaco.com/home
-  mac: FAILED at 2026-12-14T18:56:11.139935+00:00 HTTP 404: https://jobs.vaco.com/home
+  mac: FAILED at 2026-12-14T19:56:10.589407+00:00 HTTP 404: https://jobs.vaco.com/home
 The Select Group: listings=0 contracts=0 runners=cloud snapshot_runner=cloud last_success=2026-12-14T19:06:52.782225+00:00
   cloud: OK at 2026-12-14T19:06:52.782225+00:00 {'candidates': 2, 'details_read': 2, 'kept': 0, 'enumerated': 37}
 Signature Consultants: listings=3 contracts=1 runners=cloud snapshot_runner=cloud last_success=2026-12-14T19:07:10.793181+00:00
@@ -53,20 +53,19 @@ Signature Consultants: listings=3 contracts=1 runners=cloud snapshot_runner=clou
   mac: OK at 2026-12-11T15:56:48.945201+00:00 {'candidates': 17, 'details_read': 17, 'kept': 2, 'enumerated': 236}
 Collabera: listings=11 contracts=10 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-14T18:11:13.754924+00:00
   cloud: FAILED at 2026-12-14T19:09:28.786842+00:00 Collabera incomplete search count
-  mac: OK at 2026-12-10T15:07:01.342371+00:00 {'enumerated': 414, 'details_read': 69, 'kept': 13, 'browser_used': False}
+  mac: FAILED at 2026-12-14T19:58:27.192386+00:00 Collabera incomplete search count
 Mindlance: listings=0 contracts=0 runners=cloud+mac snapshot_runner=none last_success=never
   cloud: FAILED at 2026-12-14T19:07:31.524016+00:00 3/84 detail pages failed: Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=22991753&SearchString=&StatesString=; Full JobPosting data missing: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=20581610&SearchString=&StatesString=
-  mac: FAILED at 2026-12-14T19:02:01.512332+00:00 Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=
+  mac: FAILED at 2026-12-14T20:01:55.259236+00:00 Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=
 Motion Recruitment: listings=9 contracts=6 runners=cloud snapshot_runner=cloud last_success=2026-12-14T19:07:41.883804+00:00
   cloud: OK at 2026-12-14T19:07:41.883804+00:00 {'candidates': 84, 'details_read': 84, 'kept': 9, 'enumerated': 703}
   mac: OK at 2026-12-10T06:57:35.241167+00:00 {'candidates': 87, 'details_read': 87, 'kept': 9, 'enumerated': 749}
 
-TOTAL listings=428 contracts=389
+TOTAL listings=430 contracts=390
 METADATA posted_contacts=58 named_clients=1 required_certifications=14
 Blank optional fields mean the posting did not supply a usable explicit value. Posted contacts can be individuals or recruitment teams.
 
 Recent unattended runs:
-{"completed_at": "2026-12-14T15:08:41.851642+00:00", "firms_attempted": 19, "firms_failed": 5, "firms_succeeded": 14, "id": "49316819630", "route": "cloud", "started_at": "2026-12-14T15:04:30.744180+00:00", "timer_fired_at": "2026-12-14T15:04:18.035452+00:00", "timer_run_id": "49304246767", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-14T16:12:23.483102+00:00", "firms_attempted": 19, "firms_failed": 4, "firms_succeeded": 15, "id": "49329948348", "route": "cloud", "started_at": "2026-12-14T16:04:40.578232+00:00", "timer_fired_at": "2026-12-14T16:04:29.969444+00:00", "timer_run_id": "49316815809", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-14T17:08:02.714752+00:00", "firms_attempted": 5, "firms_failed": 3, "firms_succeeded": 2, "id": "263f33fc-0cb5-45d1-88ab-23c13b80b179", "route": "mac", "started_at": "2026-12-14T07:02:59.313715+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-12-14T17:12:49.253388+00:00", "firms_attempted": 19, "firms_failed": 3, "firms_succeeded": 16, "id": "49343016967", "route": "cloud", "started_at": "2026-12-14T17:04:54.604943+00:00", "timer_fired_at": "2026-12-14T17:04:41.530799+00:00", "timer_run_id": "49329942597", "trigger": "cloud_clock"}
@@ -74,3 +73,4 @@ Recent unattended runs:
 {"completed_at": "2026-12-14T18:36:04.924716+00:00", "firms_attempted": 3, "firms_failed": 3, "firms_succeeded": 0, "id": "86751da5-c4f9-42a7-a727-6fc54ec3ae23", "route": "mac", "started_at": "2026-12-14T17:58:22.786396+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-12-14T19:02:01.524781+00:00", "firms_attempted": 4, "firms_failed": 3, "firms_succeeded": 1, "id": "9a3772c6-6e38-4b1f-853a-f36ff6bbe9eb", "route": "mac", "started_at": "2026-12-14T18:56:08.694228+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-12-14T19:09:28.801136+00:00", "firms_attempted": 19, "firms_failed": 5, "firms_succeeded": 14, "id": "49368098511", "route": "cloud", "started_at": "2026-12-14T19:05:14.678427+00:00", "timer_fired_at": "2026-12-14T19:05:01.890685+00:00", "timer_run_id": "49355688751", "trigger": "cloud_clock"}
+{"completed_at": "2026-12-14T20:01:55.279887+00:00", "firms_attempted": 5, "firms_failed": 4, "firms_succeeded": 1, "id": "fd0a92ae-5cb6-4e85-a843-2cdf71df3205", "route": "mac", "started_at": "2026-12-14T19:56:07.827843+00:00", "trigger": "mac_launchd"}
