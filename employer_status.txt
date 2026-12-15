@@ -1,46 +1,37 @@
 Employer job feed
-Published UTC: 2026-12-15T15:18:49.570722+00:00
+Published UTC: 2026-12-15T16:13:32.624497+00:00
 Repository: https://github.com/slimfrmdafo/staffing-job-feed
 Feed: https://raw.githubusercontent.com/slimfrmdafo/staffing-job-feed/feed/employer_jobs.csv
 Priority employers are attempted on every cloud run. Mac retries only employers whose latest cloud attempt failed.
 Only a complete successful newer pull replaces its own employer snapshot. Failures retain prior rows.
 Employer and staffing files have separate state; publications preserve both feeds.
 
-Bank of America: listings=22 runners=cloud snapshot_runner=cloud last_success=2026-12-15T15:08:07.858334+00:00
-  cloud: OK at 2026-12-15T15:08:07.858334+00:00 {'enumerated': 2022, 'enumerated_raw': 2022, 'advertised': 2022, 'details_read': 124, 'kept': 22, 'method': 'employer search service + canonical full detail pages'}
+Bank of America: listings=22 runners=cloud snapshot_runner=cloud last_success=2026-12-15T16:08:18.700288+00:00
+  cloud: OK at 2026-12-15T16:08:18.700288+00:00 {'enumerated': 2022, 'enumerated_raw': 2022, 'advertised': 2022, 'details_read': 124, 'kept': 22, 'method': 'employer search service + canonical full detail pages'}
   mac (historical; newer cloud pull recovered): OK at 2026-12-15T03:15:32.406094+00:00 {'enumerated': 2025, 'enumerated_raw': 2025, 'advertised': 2025, 'details_read': 128, 'kept': 22, 'method': 'employer search service + canonical full detail pages'}
 Wells Fargo: listings=16 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:37:08.212968+00:00
-  cloud: FAILED at 2026-12-15T15:08:16.182158+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs", waiting until "networkidle"
-
+  cloud: FAILED at 2026-12-15T16:07:28.993216+00:00 CollectionError: Browser search HTTP 429: https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs
   mac: FAILED at 2026-12-15T13:57:44.997701+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs", waiting until "networkidle"
 
 Truist: listings=33 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:37:31.624335+00:00
-  cloud: FAILED at 2026-12-15T15:08:16.200601+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://truist.wd1.myworkdayjobs.com/Careers", waiting until "networkidle"
-
+  cloud: FAILED at 2026-12-15T16:07:28.954067+00:00 CollectionError: Browser search HTTP 429: https://truist.wd1.myworkdayjobs.com/wday/cxs/truist/Careers/jobs
   mac: FAILED at 2026-12-15T13:57:44.996619+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://truist.wd1.myworkdayjobs.com/Careers", waiting until "networkidle"
 
 Duke Energy: listings=4 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:36:13.172327+00:00
-  cloud: FAILED at 2026-12-15T15:08:16.207300+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://dukeenergy.wd1.myworkdayjobs.com/search", waiting until "networkidle"
-
+  cloud: FAILED at 2026-12-15T16:07:27.173565+00:00 CollectionError: Browser search HTTP 429: https://dukeenergy.wd1.myworkdayjobs.com/wday/cxs/dukeenergy/search/jobs
   mac: FAILED at 2026-12-15T13:57:44.995826+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://dukeenergy.wd1.myworkdayjobs.com/search", waiting until "networkidle"
 
-Lowe's: listings=9 runners=cloud snapshot_runner=cloud last_success=2026-12-15T15:08:17.527854+00:00
-  cloud: OK at 2026-12-15T15:08:17.527854+00:00 {'enumerated': 4058, 'enumerated_raw': 4058, 'advertised': 4058, 'details_read': 11, 'kept': 9, 'method': 'employer current search widget + canonical full detail pages', 'known_missing_details_rechecked': 0}
+Lowe's: listings=9 runners=cloud snapshot_runner=cloud last_success=2026-12-15T16:07:44.184934+00:00
+  cloud: OK at 2026-12-15T16:07:44.184934+00:00 {'enumerated': 4058, 'enumerated_raw': 4058, 'advertised': 4058, 'details_read': 11, 'kept': 9, 'method': 'employer current search widget + canonical full detail pages', 'known_missing_details_rechecked': 0}
   mac (historical; newer cloud pull recovered): OK at 2026-12-14T20:25:47.423561+00:00 {'enumerated': 4088, 'enumerated_raw': 4088, 'advertised': 4088, 'details_read': 12, 'kept': 9, 'method': 'employer current search widget + canonical full detail pages', 'known_missing_details_rechecked': 0}
 Ally Financial: listings=3 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:36:58.393270+00:00
-  cloud: FAILED at 2026-12-15T15:09:17.049841+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:08:29.428399+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://ally.wd1.myworkdayjobs.com/Ally", waiting until "networkidle"
 
@@ -49,7 +40,7 @@ Call log:
   - navigating to "https://ally.wd1.myworkdayjobs.com/Ally", waiting until "networkidle"
 
 TIAA: listings=2 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:37:07.526721+00:00
-  cloud: FAILED at 2026-12-15T15:09:17.272999+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:08:29.430870+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://tiaa.wd1.myworkdayjobs.com/Search", waiting until "networkidle"
 
@@ -58,13 +49,13 @@ Call log:
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
 Citigroup: listings=8 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:38:57.090604+00:00
-  cloud: FAILED at 2026-12-15T15:08:25.494519+00:00 CollectionError: Browser search HTTP 429: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs
+  cloud: FAILED at 2026-12-15T16:07:53.516103+00:00 CollectionError: Browser search HTTP 429: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs
   mac: FAILED at 2026-12-15T14:00:35.288964+00:00 Error: Page.evaluate: TypeError: Failed to fetch
     at eval (eval at evaluate (:370:30), <anonymous>:1:36)
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
 AT&T: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:37:43.678187+00:00
-  cloud: FAILED at 2026-12-15T15:09:18.570044+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:08:53.863877+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://att.wd1.myworkdayjobs.com/ATTGeneral", waiting until "networkidle"
 
@@ -72,11 +63,11 @@ Call log:
     at eval (eval at evaluate (:370:30), <anonymous>:1:36)
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
-Trane Technologies: listings=2 runners=cloud snapshot_runner=cloud last_success=2026-12-15T15:08:53.991791+00:00
-  cloud: OK at 2026-12-15T15:08:53.991791+00:00 {'enumerated': 793, 'enumerated_raw': 793, 'advertised': 793, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 38, 'closed_during_pull': 0, 'kept': 2, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'locationCountry': ['bc33aa3152ec42d4995f4791a106ed09']}}
+Trane Technologies: listings=2 runners=cloud snapshot_runner=cloud last_success=2026-12-15T16:08:46.790778+00:00
+  cloud: OK at 2026-12-15T16:08:46.790778+00:00 {'enumerated': 795, 'enumerated_raw': 795, 'advertised': 795, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': ['JR-12479'], 'details_read': 38, 'closed_during_pull': 0, 'kept': 2, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'locationCountry': ['bc33aa3152ec42d4995f4791a106ed09']}}
   mac (historical; newer cloud pull recovered): OK at 2026-12-10T20:37:46.311406+00:00 {'enumerated': 834, 'enumerated_raw': 834, 'advertised': 834, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': ['92602157'], 'details_read': 40, 'closed_during_pull': 0, 'kept': 2, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'locationCountry': ['bc33aa3152ec42d4995f4791a106ed09']}}
 The Hartford: listings=1 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:37:59.049704+00:00
-  cloud: FAILED at 2026-12-15T15:09:54.494279+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:09:29.863609+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://thehartford.wd5.myworkdayjobs.com/Careers_External", waiting until "networkidle"
 
@@ -85,7 +76,7 @@ Call log:
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
 Albemarle: listings=3 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:37:53.785257+00:00
-  cloud: FAILED at 2026-12-15T15:10:17.644177+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:09:29.849001+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://albemarle.wd5.myworkdayjobs.com/External", waiting until "networkidle"
 
@@ -94,7 +85,7 @@ Call log:
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
 Sunbelt Rentals: listings=4 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:38:13.324609+00:00
-  cloud: FAILED at 2026-12-15T15:10:17.968954+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:09:47.146058+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://sunbeltrentals.wd1.myworkdayjobs.com/sbcareers", waiting until "networkidle"
 
@@ -103,28 +94,22 @@ Call log:
   - navigating to "https://sunbeltrentals.wd1.myworkdayjobs.com/sbcareers", waiting until "networkidle"
 
 Premier: listings=1 runners=cloud+mac snapshot_runner=mac last_success=2026-12-15T14:02:55.156221+00:00
-  cloud: FAILED at 2026-12-15T15:10:19.346692+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://premierinc.wd1.myworkdayjobs.com/External_Professional", waiting until "networkidle"
-
+  cloud: FAILED at 2026-12-15T16:09:05.931480+00:00 CollectionError: Browser search HTTP 429: https://premierinc.wd1.myworkdayjobs.com/wday/cxs/premierinc/External_Professional/jobs
   mac: OK at 2026-12-15T14:02:55.156221+00:00 {'enumerated': 40, 'enumerated_raw': 40, 'advertised': 40, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 1, 'closed_during_pull': 0, 'kept': 1, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
 RXO: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:38:27.990122+00:00
-  cloud: FAILED at 2026-12-15T15:10:03.862913+00:00 CollectionError: Browser search HTTP 429: https://rxo.wd501.myworkdayjobs.com/wday/cxs/rxo/rxojobs/jobs
+  cloud: FAILED at 2026-12-15T16:09:14.887672+00:00 CollectionError: Browser search HTTP 429: https://rxo.wd501.myworkdayjobs.com/wday/cxs/rxo/rxojobs/jobs
   mac: FAILED at 2026-12-15T14:02:50.040357+00:00 TimeoutError: Locator.inner_text: Timeout 30000ms exceeded.
 Call log:
   - waiting for locator("body")
 
 Carrier Global: listings=4 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:38:26.264997+00:00
-  cloud: FAILED at 2026-12-15T15:11:04.400187+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://carrier.wd5.myworkdayjobs.com/jobs", waiting until "networkidle"
-
+  cloud: FAILED at 2026-12-15T16:09:25.790090+00:00 CollectionError: Browser search HTTP 429: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs
   mac: FAILED at 2026-12-15T14:07:01.059442+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://carrier.wd5.myworkdayjobs.com/jobs", waiting until "networkidle"
 
 Hendrick Automotive Group: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:38:27.118676+00:00
-  cloud: FAILED at 2026-12-15T15:11:18.206592+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:10:26.143390+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://hendrick.wd5.myworkdayjobs.com/HendrickCareers", waiting until "networkidle"
 
@@ -133,7 +118,7 @@ Call log:
   - navigating to "https://hendrick.wd5.myworkdayjobs.com/HendrickCareers", waiting until "networkidle"
 
 American Tire Distributors: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:38:39.680130+00:00
-  cloud: FAILED at 2026-12-15T15:11:18.742720+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:10:30.240361+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://atd.wd1.myworkdayjobs.com/American_Tire_Distributors", waiting until "networkidle"
 
@@ -142,7 +127,7 @@ Call log:
   - navigating to "https://atd.wd1.myworkdayjobs.com/American_Tire_Distributors", waiting until "networkidle"
 
 Movement Mortgage: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-15T03:41:32.947545+00:00
-  cloud: FAILED at 2026-12-15T15:11:20.266786+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:10:30.291808+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://movement.wd1.myworkdayjobs.com/Careers", waiting until "networkidle"
 
@@ -151,34 +136,34 @@ Call log:
   - navigating to "https://movement.wd1.myworkdayjobs.com/Careers", waiting until "networkidle"
 
 Kohl's: listings=0 runners=cloud+mac snapshot_runner=mac last_success=2026-12-11T13:49:39.332199+00:00
-  cloud: FAILED at 2026-12-15T15:11:13.606102+00:00 CollectionError: Browser search HTTP 429: https://kohls.wd504.myworkdayjobs.com/wday/cxs/kohls/kohlscareers/jobs
+  cloud: FAILED at 2026-12-15T16:09:55.297096+00:00 CollectionError: Browser search HTTP 429: https://kohls.wd504.myworkdayjobs.com/wday/cxs/kohls/kohlscareers/jobs
   mac: FAILED at 2026-12-15T14:21:26.435422+00:00 Error: Page.evaluate: TypeError: Failed to fetch
     at eval (eval at evaluate (:370:30), <anonymous>:1:36)
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
 OrthoCarolina: listings=1 runners=cloud+mac snapshot_runner=mac last_success=2026-12-14T20:28:39.053528+00:00
-  cloud: FAILED at 2026-12-15T15:11:23.390433+00:00 CollectionError: Browser search HTTP 429: https://ths.wd504.myworkdayjobs.com/wday/cxs/ths/OrthoCarolina/jobs
+  cloud: FAILED at 2026-12-15T16:10:55.645702+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://ths.wd504.myworkdayjobs.com/OrthoCarolina", waiting until "networkidle"
+
   mac: FAILED at 2026-12-15T14:21:26.399106+00:00 Error: Page.evaluate: TypeError: Failed to fetch
     at eval (eval at evaluate (:370:30), <anonymous>:1:36)
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
 Campbell Snacks: listings=4 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:38:47.131422+00:00
-  cloud: FAILED at 2026-12-15T15:12:18.752611+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite", waiting until "networkidle"
-
+  cloud: FAILED at 2026-12-15T16:10:34.570040+00:00 CollectionError: Browser search HTTP 429: https://campbellsoup.wd5.myworkdayjobs.com/wday/cxs/campbellsoup/ExternalCareers_GlobalSite/jobs
   mac: FAILED at 2026-12-15T14:16:09.660800+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://campbellsoup.wd5.myworkdayjobs.com/ExternalCareers_GlobalSite", waiting until "networkidle"
 
 J.B. Hunt: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:38:59.061964+00:00
-  cloud: FAILED at 2026-12-15T15:11:28.353858+00:00 CollectionError: Browser search HTTP 429: https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs
+  cloud: FAILED at 2026-12-15T16:10:39.373463+00:00 CollectionError: Browser search HTTP 429: https://jbhunt.wd501.myworkdayjobs.com/wday/cxs/jbhunt/Careers/jobs
   mac: FAILED at 2026-12-15T14:16:07.985675+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://jbhunt.wd501.myworkdayjobs.com/Careers", waiting until "networkidle"
 
 Dick's Sporting Goods: listings=1 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:40:22.246257+00:00
-  cloud: FAILED at 2026-12-15T15:12:21.104127+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:11:30.725045+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG", waiting until "networkidle"
 
@@ -187,7 +172,7 @@ Call log:
   - navigating to "https://dickssportinggoods.wd1.myworkdayjobs.com/DSG", waiting until "networkidle"
 
 Prysmian Group: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:39:10.446100+00:00
-  cloud: FAILED at 2026-12-15T15:12:24.187051+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:11:34.953913+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://prysmiangroup.wd3.myworkdayjobs.com/Careers", waiting until "networkidle"
 
@@ -196,7 +181,7 @@ Call log:
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
 Ryder System: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:39:22.854452+00:00
-  cloud: FAILED at 2026-12-15T15:12:28.873063+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:11:39.726998+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://ryder.wd5.myworkdayjobs.com/RyderCareers", waiting until "networkidle"
 
@@ -205,16 +190,13 @@ Call log:
   - navigating to "https://ryder.wd5.myworkdayjobs.com/RyderCareers", waiting until "networkidle"
 
 Curtiss-Wright: listings=1 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:39:36.175479+00:00
-  cloud: FAILED at 2026-12-15T15:13:19.298419+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site", waiting until "networkidle"
-
+  cloud: FAILED at 2026-12-15T16:11:04.087733+00:00 CollectionError: Browser search HTTP 429: https://curtisswright.wd1.myworkdayjobs.com/wday/cxs/curtisswright/CW_External_Career_Site/jobs
   mac: FAILED at 2026-12-15T14:25:23.865159+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://curtisswright.wd1.myworkdayjobs.com/CW_External_Career_Site", waiting until "networkidle"
 
 Rosendin Electric: listings=5 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:40:07.588133+00:00
-  cloud: FAILED at 2026-12-15T15:13:21.792230+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:12:04.446385+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://rosendin.wd1.myworkdayjobs.com/Careers", waiting until "networkidle"
 
@@ -223,19 +205,22 @@ Call log:
   - navigating to "https://rosendin.wd1.myworkdayjobs.com/Careers", waiting until "networkidle"
 
 Celgard: listings=1 runners=cloud+mac snapshot_runner=mac last_success=2026-12-15T02:11:42.288456+00:00
-  cloud: FAILED at 2026-12-15T15:12:33.128716+00:00 CollectionError: Browser search HTTP 429: https://akamerica.wd501.myworkdayjobs.com/wday/cxs/akamerica/aka/jobs
+  cloud: FAILED at 2026-12-15T16:12:31.092244+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://akamerica.wd501.myworkdayjobs.com/aka/?hiringCompany=2f24a4199827013877171f1c223b682f", waiting until "networkidle"
+
   mac: FAILED at 2026-12-15T14:29:19.969104+00:00 Error: Page.evaluate: TypeError: Failed to fetch
     at eval (eval at evaluate (:370:30), <anonymous>:1:36)
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
 UFP Industries: listings=3 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:39:54.694601+00:00
-  cloud: FAILED at 2026-12-15T15:12:37.612056+00:00 CollectionError: Browser search HTTP 429: https://ufpi.wd503.myworkdayjobs.com/wday/cxs/ufpi/ufpi/jobs
+  cloud: FAILED at 2026-12-15T16:11:44.430514+00:00 CollectionError: Browser search HTTP 429: https://ufpi.wd503.myworkdayjobs.com/wday/cxs/ufpi/ufpi/jobs
   mac: FAILED at 2026-12-15T14:34:13.066655+00:00 Error: Page.evaluate: TypeError: Failed to fetch
     at eval (eval at evaluate (:370:30), <anonymous>:1:36)
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
 Husqvarna Group: listings=1 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-02T10:44:00.254392+00:00
-  cloud: FAILED at 2026-12-15T15:13:33.644093+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:12:40.073054+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://husqvarnagroup.wd3.myworkdayjobs.com/External_Career_Site", waiting until "networkidle"
 
@@ -244,7 +229,7 @@ Call log:
   - navigating to "https://husqvarnagroup.wd3.myworkdayjobs.com/External_Career_Site", waiting until "networkidle"
 
 CLA: listings=3 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:40:20.617782+00:00
-  cloud: FAILED at 2026-12-15T15:13:38.117797+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:12:44.771068+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA", waiting until "networkidle"
 
@@ -252,20 +237,20 @@ Call log:
 Call log:
   - navigating to "https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA", waiting until "networkidle"
 
-Whistle Express Car Wash: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-15T15:13:28.322263+00:00
-  cloud: OK at 2026-12-15T15:13:28.322263+00:00 {'enumerated': 461, 'enumerated_raw': 461, 'advertised': 461, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 0, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'locationCountry': ['bc33aa3152ec42d4995f4791a106ed09']}}
+Whistle Express Car Wash: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-15T16:12:13.495596+00:00
+  cloud: OK at 2026-12-15T16:12:13.495596+00:00 {'enumerated': 461, 'enumerated_raw': 461, 'advertised': 461, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 0, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {'locationCountry': ['bc33aa3152ec42d4995f4791a106ed09']}}
   mac (historical; newer cloud pull recovered): FAILED at 2026-12-05T05:47:40.549748+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://whistleexpresscarwash.wd108.myworkdayjobs.com/Whistle_Express_Car_Wash", waiting until "networkidle"
 
 Comporium: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-15T10:45:04.719176+00:00
-  cloud: FAILED at 2026-12-15T15:14:22.321466+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:13:13.848285+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://comporium.wd1.myworkdayjobs.com/Comporium_Careers", waiting until "networkidle"
 
   mac: OK at 2026-12-15T04:29:08.907747+00:00 {'enumerated': 3, 'enumerated_raw': 3, 'advertised': 3, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 0, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
 Pepsi Bottling Ventures: listings=0 runners=cloud+mac snapshot_runner=cloud last_success=2026-12-01T22:40:27.544970+00:00
-  cloud: FAILED at 2026-12-15T15:14:28.858511+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
+  cloud: FAILED at 2026-12-15T16:13:31.451551+00:00 TimeoutError: Page.goto: Timeout 60000ms exceeded.
 Call log:
   - navigating to "https://pbv.wd503.myworkdayjobs.com/external", waiting until "networkidle"
 
@@ -273,24 +258,23 @@ Call log:
     at eval (eval at evaluate (:370:30), <anonymous>:1:36)
     at UtilityScript.evaluate (<anonymous>:377:18)
     at UtilityScript.<anonymous> (<anonymous>:1:44)
-North Carolina State Government: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-15T15:13:58.540144+00:00
-  cloud: OK at 2026-12-15T15:13:58.540144+00:00 {'enumerated': 977, 'enumerated_raw': 977, 'advertised': 977, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 14, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
+North Carolina State Government: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-15T16:13:07.745143+00:00
+  cloud: OK at 2026-12-15T16:13:07.745143+00:00 {'enumerated': 981, 'enumerated_raw': 981, 'advertised': 981, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 14, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
   mac (historical; newer cloud pull recovered): OK at 2026-12-10T11:44:51.304010+00:00 {'enumerated': 965, 'enumerated_raw': 965, 'advertised': 965, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 20, 'closed_during_pull': 0, 'kept': 2, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
-Charlotte Douglas International Airport: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-15T15:13:43.760260+00:00
-  cloud: OK at 2026-12-15T15:13:43.760260+00:00 {'enumerated': 42, 'enumerated_raw': 42, 'advertised': 42, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 5, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
+Charlotte Douglas International Airport: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-15T16:12:50.219443+00:00
+  cloud: OK at 2026-12-15T16:12:50.219443+00:00 {'enumerated': 45, 'enumerated_raw': 45, 'advertised': 45, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 6, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
   mac (historical; newer cloud pull recovered): OK at 2026-12-05T06:53:04.481135+00:00 {'enumerated': 31, 'enumerated_raw': 31, 'advertised': 31, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 6, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
-City of Charlotte: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-15T15:13:49.004528+00:00
-  cloud: OK at 2026-12-15T15:13:49.004528+00:00 {'enumerated': 42, 'enumerated_raw': 42, 'advertised': 42, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 5, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
+City of Charlotte: listings=0 runners=cloud snapshot_runner=cloud last_success=2026-12-15T16:12:55.299078+00:00
+  cloud: OK at 2026-12-15T16:12:55.299078+00:00 {'enumerated': 45, 'enumerated_raw': 45, 'advertised': 45, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 6, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
   mac (historical; newer cloud pull recovered): OK at 2026-12-05T06:53:12.163467+00:00 {'enumerated': 31, 'enumerated_raw': 31, 'advertised': 31, 'location_partitions': 0, 'partition_advertised_counts': [], 'unpublished_index_ids': [], 'details_read': 6, 'closed_during_pull': 0, 'kept': 0, 'method': 'ordinary browser + first-party full posting endpoint', 'scope_facets': {}}
-Honeywell: listings=8 runners=cloud snapshot_runner=cloud last_success=2026-12-15T15:14:17.644574+00:00
-  cloud: OK at 2026-12-15T15:14:17.644574+00:00 {'enumerated': 1238, 'enumerated_raw': 1238, 'advertised': 1238, 'details_read': 40, 'kept': 8, 'method': 'employer Oracle search + full requisition detail resource'}
+Honeywell: listings=8 runners=cloud snapshot_runner=cloud last_success=2026-12-15T16:13:25.940307+00:00
+  cloud: OK at 2026-12-15T16:13:25.940307+00:00 {'enumerated': 1235, 'enumerated_raw': 1235, 'advertised': 1235, 'details_read': 40, 'kept': 8, 'method': 'employer Oracle search + full requisition detail resource'}
   mac (historical; newer cloud pull recovered): FAILED at 2026-12-14T04:49:46.009412+00:00 CollectionError: Oracle search truncated/repeated
 
 TOTAL listings=140 posted_contacts=0
 Unknown optional fields remain empty. All included listings use full posting details.
 
 Recent run receipts:
-{"completed_at": "2026-12-15T04:30:11.497768+00:00", "firms_attempted": 30, "firms_failed": 29, "firms_succeeded": 1, "id": "3c9f0596-2d1f-4328-9097-d01412293f5d", "route": "mac", "started_at": "2026-12-15T04:24:49.936178+00:00", "trigger": "mac_launchd"}
 {"completed_at": "2026-12-15T04:45:25.256648+00:00", "firms_attempted": 39, "firms_failed": 31, "firms_succeeded": 8, "id": "49464685179", "route": "cloud", "started_at": "2026-12-15T04:39:26.637147+00:00", "timer_fired_at": "2026-12-15T04:38:51.504985+00:00", "timer_run_id": "49456644477", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-15T05:47:05.232791+00:00", "firms_attempted": 39, "firms_failed": 31, "firms_succeeded": 8, "id": "49472689954", "route": "cloud", "started_at": "2026-12-15T05:39:55.382650+00:00", "timer_fired_at": "2026-12-15T05:39:02.018197+00:00", "timer_run_id": "49464682627", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-15T06:45:07.989100+00:00", "firms_attempted": 39, "firms_failed": 31, "firms_succeeded": 8, "id": "49481067504", "route": "cloud", "started_at": "2026-12-15T06:39:42.341082+00:00", "timer_fired_at": "2026-12-15T06:39:12.384265+00:00", "timer_run_id": "49472686904", "trigger": "cloud_clock"}
@@ -300,3 +284,4 @@ Recent run receipts:
 {"completed_at": "2026-12-15T10:45:50.803754+00:00", "firms_attempted": 39, "firms_failed": 30, "firms_succeeded": 9, "id": "49520942168", "route": "cloud", "started_at": "2026-12-15T10:40:28.094944+00:00", "timer_fired_at": "2026-12-15T10:39:54.257543+00:00", "timer_run_id": "49510046120", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-15T15:14:28.863139+00:00", "firms_attempted": 39, "firms_failed": 31, "firms_succeeded": 8, "id": "49571464857", "route": "cloud", "started_at": "2026-12-15T15:07:13.722863+00:00", "timer_fired_at": "2026-12-15T15:06:36.667838+00:00", "timer_run_id": "49558689499", "trigger": "cloud_clock"}
 {"completed_at": "2026-12-15T14:34:13.069145+00:00", "firms_attempted": 30, "firms_failed": 29, "firms_succeeded": 1, "id": "5aa45858-0c59-4f96-bb66-31c3d0f77725", "route": "mac", "started_at": "2026-12-15T13:48:54.102952+00:00", "trigger": "mac_launchd"}
+{"completed_at": "2026-12-15T16:13:31.455114+00:00", "firms_attempted": 39, "firms_failed": 31, "firms_succeeded": 8, "id": "49584852356", "route": "cloud", "started_at": "2026-12-15T16:07:18.071832+00:00", "timer_fired_at": "2026-12-15T16:06:47.144662+00:00", "timer_run_id": "49571460128", "trigger": "cloud_clock"}
