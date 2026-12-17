@@ -5300,11 +5300,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "7/7 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3062490_usa/business-analyst-ado--reporting; Full JobPosting data missing: https://www.apexsystems.com/job/3062663_usa/senior-business-analyst-sharepoint; Full JobPosting data missing: https://www.apexsystems.com/job/3062619_usa/security-operations-analyst",
+          "error": "7/7 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3062619_usa/security-operations-analyst; Full JobPosting data missing: https://www.apexsystems.com/job/3061032_usa/it-project-manager; Full JobPosting data missing: https://www.apexsystems.com/job/3062663_usa/senior-business-analyst-sharepoint",
           "firm": "Apex Systems",
           "route": "mac",
-          "started_at": "2026-12-17T05:56:09.372166+00:00",
-          "completed_at": "2026-12-17T05:56:10.645478+00:00"
+          "started_at": "2026-12-17T06:56:09.711606+00:00",
+          "completed_at": "2026-12-17T06:56:11.254843+00:00"
         }
       },
       "snapshot_at": "2026-12-08T16:37:43.489375+00:00",
@@ -6245,11 +6245,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "4/13 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006480511/Sr-Regulatory-Affairs-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006478789/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006484090/Senior-Project-Manager",
+          "error": "4/13 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006478789/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006480511/Sr-Regulatory-Affairs-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006482231/Inventory-Control-Specialist",
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-17T05:56:09.373649+00:00",
-          "completed_at": "2026-12-17T05:56:13.832134+00:00"
+          "started_at": "2026-12-17T06:56:09.712146+00:00",
+          "completed_at": "2026-12-17T06:56:16.063377+00:00"
         }
       },
       "snapshot_at": "2026-12-16T12:13:53.312966+00:00",
@@ -7200,17 +7200,21 @@
           "completed_at": "2026-12-17T06:18:28.870297+00:00"
         },
         "mac": {
-          "ok": false,
-          "error": "Judge count mismatch",
+          "ok": true,
+          "info": {
+            "enumerated": 1856,
+            "details_read": 144,
+            "kept": 41
+          },
           "firm": "Judge Group",
           "route": "mac",
-          "started_at": "2026-12-15T19:56:19.104364+00:00",
-          "completed_at": "2026-12-15T19:57:53.781446+00:00"
+          "started_at": "2026-12-17T06:56:09.713308+00:00",
+          "completed_at": "2026-12-17T06:57:53.409611+00:00"
         }
       },
-      "snapshot_at": "2026-12-17T05:16:53.366627+00:00",
-      "completed_at": "2026-12-17T05:18:17.514316+00:00",
-      "snapshot_route": "cloud"
+      "snapshot_at": "2026-12-17T06:56:09.713308+00:00",
+      "completed_at": "2026-12-17T06:57:53.409611+00:00",
+      "snapshot_route": "mac"
     },
     "Brooksource": {
       "rows": [
@@ -9399,8 +9403,8 @@
           "error": "HTTP 404: https://jobs.vaco.com/home",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-17T05:56:09.374766+00:00",
-          "completed_at": "2026-12-17T05:56:09.817608+00:00"
+          "started_at": "2026-12-17T06:56:09.713933+00:00",
+          "completed_at": "2026-12-17T06:56:10.500865+00:00"
         }
       },
       "snapshot_at": "2026-12-07T22:37:06.315642+00:00",
@@ -9817,8 +9821,8 @@
           "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-17T05:56:09.817792+00:00",
-          "completed_at": "2026-12-17T06:02:06.617244+00:00"
+          "started_at": "2026-12-17T06:56:10.501125+00:00",
+          "completed_at": "2026-12-17T07:02:48.044317+00:00"
         }
       }
     },
@@ -10101,16 +10105,6 @@
     }
   },
   "runs": [
-    {
-      "id": "9b5c7cbf-3ff2-4a50-bd27-2ab3b21b17ab",
-      "route": "mac",
-      "started_at": "2026-12-11T01:56:13.127900+00:00",
-      "completed_at": "2026-12-11T02:04:25.560312+00:00",
-      "trigger": "mac_launchd",
-      "firms_attempted": 4,
-      "firms_succeeded": 0,
-      "firms_failed": 4
-    },
     {
       "id": "48701052758",
       "route": "cloud",
@@ -12796,7 +12790,17 @@
       "firms_failed": 5,
       "timer_run_id": "49982331447",
       "timer_fired_at": "2026-12-17T06:16:40.455581+00:00"
+    },
+    {
+      "id": "b8b91a56-211f-4193-8cf6-143c28dfc388",
+      "route": "mac",
+      "started_at": "2026-12-17T06:56:07.459365+00:00",
+      "completed_at": "2026-12-17T07:02:48.059005+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 5,
+      "firms_succeeded": 1,
+      "firms_failed": 4
     }
   ],
-  "published_at": "2026-12-17T06:23:37.263093+00:00"
+  "published_at": "2026-12-17T07:02:50.185456+00:00"
 }
