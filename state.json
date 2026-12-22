@@ -4948,11 +4948,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "4/4 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3062987_usa/senior-integrated-marketing-program-manager; Full JobPosting data missing: https://www.apexsystems.com/job/3063107_usa/project-manager; Full JobPosting data missing: https://www.apexsystems.com/job/3063006_usa/change-manager",
+          "error": "5/5 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3063107_usa/project-manager; Full JobPosting data missing: https://www.apexsystems.com/job/3063075_usa/program-manager-non-tech-2; Full JobPosting data missing: https://www.apexsystems.com/job/3062987_usa/senior-integrated-marketing-program-manager",
           "firm": "Apex Systems",
           "route": "mac",
-          "started_at": "2026-12-22T01:12:57.471602+00:00",
-          "completed_at": "2026-12-22T01:12:59.093522+00:00"
+          "started_at": "2026-12-22T06:37:29.971424+00:00",
+          "completed_at": "2026-12-22T06:37:32.515763+00:00"
         }
       },
       "snapshot_at": "2026-12-08T16:37:43.489375+00:00",
@@ -5731,17 +5731,12 @@
           "completed_at": "2026-12-22T14:39:26.652460+00:00"
         },
         "mac": {
-          "ok": true,
-          "info": {
-            "candidates": 141,
-            "details_read": 141,
-            "kept": 29,
-            "enumerated": 2309
-          },
+          "ok": false,
+          "error": "17/140 detail pages failed: HTTPSConnectionPool(host='www.randstadusa.com', port=443): Read timed out. (read timeout=60); 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/4/1390198/technical-business-analyst-it-analyst_irvine/; 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/141/1390106/project-manager_atlanta/",
           "firm": "Randstad",
           "route": "mac",
-          "started_at": "2026-12-21T23:56:15.969336+00:00",
-          "completed_at": "2026-12-21T23:57:15.326945+00:00"
+          "started_at": "2026-12-22T06:37:29.972219+00:00",
+          "completed_at": "2026-12-22T15:04:05.073491+00:00"
         }
       },
       "snapshot_at": "2026-12-22T12:35:55.326140+00:00",
@@ -5761,11 +5756,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "9/15 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006488977/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006489101/Project-Manager; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006484090/Senior-Project-Manager",
+          "error": "9/15 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006489101/Project-Manager; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006488977/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006488888/Project-Manager",
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-22T01:12:57.474498+00:00",
-          "completed_at": "2026-12-22T01:13:05.003530+00:00"
+          "started_at": "2026-12-22T06:37:29.973342+00:00",
+          "completed_at": "2026-12-22T06:37:38.101189+00:00"
         }
       },
       "snapshot_at": "2026-12-16T12:13:53.312966+00:00",
@@ -8908,8 +8903,8 @@
           "error": "HTTP 404: https://jobs.vaco.com/home",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-22T01:12:57.476785+00:00",
-          "completed_at": "2026-12-22T01:12:58.439666+00:00"
+          "started_at": "2026-12-22T06:37:29.974690+00:00",
+          "completed_at": "2026-12-22T06:37:31.212432+00:00"
         }
       },
       "snapshot_at": "2026-12-07T22:37:06.315642+00:00",
@@ -9277,8 +9272,8 @@
           "error": "(\"Connection broken: ConnectionResetError(54, 'Connection reset by peer')\", ConnectionResetError(54, 'Connection reset by peer'))",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-22T01:12:57.478004+00:00",
-          "completed_at": "2026-12-22T02:45:27.169006+00:00"
+          "started_at": "2026-12-22T06:37:31.213290+00:00",
+          "completed_at": "2026-12-22T10:12:06.511935+00:00"
         }
       }
     },
@@ -9539,18 +9534,6 @@
     }
   },
   "runs": [
-    {
-      "id": "49536437220",
-      "route": "cloud",
-      "started_at": "2026-12-15T12:08:25.144899+00:00",
-      "completed_at": "2026-12-15T12:16:37.421470+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 19,
-      "firms_succeeded": 15,
-      "firms_failed": 4,
-      "timer_run_id": "49525990764",
-      "timer_fired_at": "2026-12-15T12:08:14.916579+00:00"
-    },
     {
       "id": "49547393061",
       "route": "cloud",
@@ -12278,7 +12261,17 @@
       "firms_failed": 5,
       "timer_run_id": "51071087213",
       "timer_fired_at": "2026-12-22T14:35:57.062246+00:00"
+    },
+    {
+      "id": "c81234b6-feff-4156-97bd-420117a28d25",
+      "route": "mac",
+      "started_at": "2026-12-22T03:59:14.762034+00:00",
+      "completed_at": "2026-12-22T15:04:05.083481+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 5,
+      "firms_succeeded": 0,
+      "firms_failed": 5
     }
   ],
-  "published_at": "2026-12-22T14:43:07.868567+00:00"
+  "published_at": "2026-12-22T15:04:09.252351+00:00"
 }
