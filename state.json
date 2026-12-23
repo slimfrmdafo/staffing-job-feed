@@ -5039,8 +5039,8 @@
           "error": "2/2 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3063373_usa/program-management---program-manager-iii; Full JobPosting data missing: https://www.apexsystems.com/job/3063252_usa/senior-technical-project-manager",
           "firm": "Apex Systems",
           "route": "mac",
-          "started_at": "2026-12-23T05:56:11.712024+00:00",
-          "completed_at": "2026-12-23T05:56:14.378527+00:00"
+          "started_at": "2026-12-23T06:56:11.208288+00:00",
+          "completed_at": "2026-12-23T06:56:13.513620+00:00"
         }
       },
       "snapshot_at": "2026-12-08T16:37:43.489375+00:00",
@@ -5775,17 +5775,12 @@
           "completed_at": "2026-12-23T06:42:41.739079+00:00"
         },
         "mac": {
-          "ok": true,
-          "info": {
-            "candidates": 144,
-            "details_read": 144,
-            "kept": 27,
-            "enumerated": 2385
-          },
+          "ok": false,
+          "error": "3/144 detail pages failed: 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/141/1390940/environmental-compliance-specialist_atlanta/; 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/141/1390919/environmental-compliance-specialist_chester/; 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/4/1390647/business-analyst-sr_mclean/",
           "firm": "Randstad",
           "route": "mac",
-          "started_at": "2026-12-23T02:56:13.314425+00:00",
-          "completed_at": "2026-12-23T02:57:23.579505+00:00"
+          "started_at": "2026-12-23T06:56:11.208913+00:00",
+          "completed_at": "2026-12-23T06:58:25.651787+00:00"
         }
       },
       "snapshot_at": "2026-12-23T05:40:02.575347+00:00",
@@ -5805,11 +5800,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "9/15 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006489101/Project-Manager; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006488977/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006484090/Senior-Project-Manager",
+          "error": "9/15 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006488977/Inventory-Control-Specialist; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006484090/Senior-Project-Manager; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006489101/Project-Manager",
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-23T05:56:11.712672+00:00",
-          "completed_at": "2026-12-23T05:56:22.242916+00:00"
+          "started_at": "2026-12-23T06:56:11.210139+00:00",
+          "completed_at": "2026-12-23T06:56:20.600513+00:00"
         }
       },
       "snapshot_at": "2026-12-16T12:13:53.312966+00:00",
@@ -8886,8 +8881,8 @@
           "error": "HTTP 404: https://jobs.vaco.com/home",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-23T05:56:11.715590+00:00",
-          "completed_at": "2026-12-23T05:56:12.710779+00:00"
+          "started_at": "2026-12-23T06:56:11.210678+00:00",
+          "completed_at": "2026-12-23T06:56:12.428643+00:00"
         }
       },
       "snapshot_at": "2026-12-07T22:37:06.315642+00:00",
@@ -9255,8 +9250,8 @@
           "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-23T05:56:14.378756+00:00",
-          "completed_at": "2026-12-23T06:03:22.639523+00:00"
+          "started_at": "2026-12-23T06:56:12.434378+00:00",
+          "completed_at": "2026-12-23T07:03:09.714832+00:00"
         }
       }
     },
@@ -9517,18 +9512,6 @@
     }
   },
   "runs": [
-    {
-      "id": "49724364698",
-      "route": "cloud",
-      "started_at": "2026-12-16T05:11:52.806368+00:00",
-      "completed_at": "2026-12-16T05:21:06.304152+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 19,
-      "firms_succeeded": 15,
-      "firms_failed": 4,
-      "timer_run_id": "49716196316",
-      "timer_fired_at": "2026-12-16T05:11:42.208824+00:00"
-    },
     {
       "id": "3681b831-0efc-4bcf-85bb-2d8386eecc9d",
       "route": "mac",
@@ -12254,7 +12237,17 @@
       "firms_failed": 5,
       "timer_run_id": "51258228003",
       "timer_fired_at": "2026-12-23T06:39:45.895008+00:00"
+    },
+    {
+      "id": "cefdb213-dfad-4a15-aff1-895b595e95ed",
+      "route": "mac",
+      "started_at": "2026-12-23T06:56:08.046745+00:00",
+      "completed_at": "2026-12-23T07:03:09.729189+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 5,
+      "firms_succeeded": 0,
+      "firms_failed": 5
     }
   ],
-  "published_at": "2026-12-23T06:50:06.847378+00:00"
+  "published_at": "2026-12-23T07:03:12.580957+00:00"
 }
