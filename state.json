@@ -4946,8 +4946,8 @@
           "error": "3/3 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3063553_usa/business-execution-consultant; Full JobPosting data missing: https://www.apexsystems.com/job/3063543_usa/business-execution-consultant; Full JobPosting data missing: https://www.apexsystems.com/job/3063535_usa/project-manager",
           "firm": "Apex Systems",
           "route": "mac",
-          "started_at": "2026-12-29T15:03:44.860957+00:00",
-          "completed_at": "2026-12-29T15:03:46.688187+00:00"
+          "started_at": "2026-12-29T16:00:09.331188+00:00",
+          "completed_at": "2026-12-29T16:00:11.320990+00:00"
         }
       },
       "snapshot_at": "2026-12-08T16:37:43.489375+00:00",
@@ -5687,12 +5687,17 @@
           "completed_at": "2026-12-29T16:20:40.667678+00:00"
         },
         "mac": {
-          "ok": false,
-          "error": "17/141 detail pages failed: 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/308/ab_5236513/operations-manager_woburn/; 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/4/1391236/senior-business-systems-analyst-sap-s-4hana-supply-chain-and-manufacturing_middletown/; 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/4/1390985/senior-business-analyst_torrance/",
+          "ok": true,
+          "info": {
+            "candidates": 141,
+            "details_read": 141,
+            "kept": 29,
+            "enumerated": 2305
+          },
           "firm": "Randstad",
           "route": "mac",
-          "started_at": "2026-12-29T15:03:44.862946+00:00",
-          "completed_at": "2026-12-29T15:47:56.903338+00:00"
+          "started_at": "2026-12-29T16:00:09.333028+00:00",
+          "completed_at": "2026-12-29T16:07:45.514230+00:00"
         }
       },
       "snapshot_at": "2026-12-29T16:19:38.339329+00:00",
@@ -8522,15 +8527,15 @@
         "mac": {
           "ok": true,
           "info": {
-            "enumerated": 629,
+            "enumerated": 628,
             "details_read": 41,
             "kept": 2,
             "browser_used": false
           },
           "firm": "Addison Group",
           "route": "mac",
-          "started_at": "2026-12-29T11:01:12.737132+00:00",
-          "completed_at": "2026-12-29T14:03:24.284318+00:00"
+          "started_at": "2026-12-29T16:00:09.334099+00:00",
+          "completed_at": "2026-12-29T16:05:01.063175+00:00"
         }
       },
       "snapshot_at": "2026-12-29T16:20:40.667736+00:00",
@@ -8576,8 +8581,8 @@
           "error": "HTTP 404: https://jobs.vaco.com/home",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-29T15:03:44.864520+00:00",
-          "completed_at": "2026-12-29T15:03:45.785791+00:00"
+          "started_at": "2026-12-29T16:00:09.336848+00:00",
+          "completed_at": "2026-12-29T16:00:10.605795+00:00"
         }
       },
       "snapshot_at": "2026-12-07T22:37:06.315642+00:00",
@@ -8942,11 +8947,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=29691056&SearchString=&StatesString=",
+          "error": "Page.goto: net::ERR_NETWORK_CHANGED at https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=29707619&SearchString=&StatesString=\nCall log:\n  - navigating to \"https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=29707619&SearchString=&StatesString=\", waiting until \"domcontentloaded\"\n",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-29T15:03:44.867735+00:00",
-          "completed_at": "2026-12-29T15:35:50.120755+00:00"
+          "started_at": "2026-12-29T16:00:10.613837+00:00",
+          "completed_at": "2026-12-29T16:27:18.770144+00:00"
         }
       }
     },
@@ -9207,18 +9212,6 @@
     }
   },
   "runs": [
-    {
-      "id": "51558750014",
-      "route": "cloud",
-      "started_at": "2026-12-24T09:46:52.401620+00:00",
-      "completed_at": "2026-12-24T09:52:52.594553+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 19,
-      "firms_succeeded": 14,
-      "firms_failed": 5,
-      "timer_run_id": "51548642766",
-      "timer_fired_at": "2026-12-24T09:46:37.884480+00:00"
-    },
     {
       "id": "8eb995b4-649b-49a0-80e5-59c912f4479e",
       "route": "mac",
@@ -11860,7 +11853,17 @@
       "firms_failed": 4,
       "timer_run_id": "52550795139",
       "timer_fired_at": "2026-12-29T16:19:07.556840+00:00"
+    },
+    {
+      "id": "ed407be5-42a1-4c37-94cc-10a14919f4c9",
+      "route": "mac",
+      "started_at": "2026-12-29T16:00:07.122825+00:00",
+      "completed_at": "2026-12-29T16:27:18.795716+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 5,
+      "firms_succeeded": 2,
+      "firms_failed": 3
     }
   ],
-  "published_at": "2026-12-29T16:22:14.918692+00:00"
+  "published_at": "2026-12-29T16:27:22.370509+00:00"
 }
