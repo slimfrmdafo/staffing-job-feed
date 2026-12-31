@@ -5119,11 +5119,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "3/3 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3063833_usa/business-analyst; Full JobPosting data missing: https://www.apexsystems.com/job/3063788_usa/business-systems-operations-analyst; Full JobPosting data missing: https://www.apexsystems.com/job/3063793_usa/sr-change-management-spec",
+          "error": "3/3 detail pages failed: Full JobPosting data missing: https://www.apexsystems.com/job/3063833_usa/business-analyst; Full JobPosting data missing: https://www.apexsystems.com/job/3063793_usa/sr-change-management-spec; Full JobPosting data missing: https://www.apexsystems.com/job/3063788_usa/business-systems-operations-analyst",
           "firm": "Apex Systems",
           "route": "mac",
-          "started_at": "2026-12-31T18:56:10.638597+00:00",
-          "completed_at": "2026-12-31T18:56:13.784038+00:00"
+          "started_at": "2026-12-31T19:56:10.472121+00:00",
+          "completed_at": "2026-12-31T19:56:13.595108+00:00"
         }
       },
       "snapshot_at": "2026-12-08T16:37:43.489375+00:00",
@@ -5858,17 +5858,12 @@
           "completed_at": "2026-12-31T19:36:13.401083+00:00"
         },
         "mac": {
-          "ok": true,
-          "info": {
-            "candidates": 140,
-            "details_read": 140,
-            "kept": 29,
-            "enumerated": 2289
-          },
+          "ok": false,
+          "error": "23/140 detail pages failed: 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/309/ab_5243435/quality-control-associate_memphis/; 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/308/ab_5243372/business-execution-consultant-4_charlotte/; 503 Server Error: Service Unavailable for url: https://www.randstadusa.com/jobs/4/1391356/sr-project-manager-payments-implementations_atlanta/",
           "firm": "Randstad",
           "route": "mac",
-          "started_at": "2026-12-31T18:56:10.639435+00:00",
-          "completed_at": "2026-12-31T18:57:51.910398+00:00"
+          "started_at": "2026-12-31T19:56:10.473169+00:00",
+          "completed_at": "2026-12-31T19:59:25.529675+00:00"
         }
       },
       "snapshot_at": "2026-12-31T18:56:10.639435+00:00",
@@ -5888,11 +5883,11 @@
         },
         "mac": {
           "ok": false,
-          "error": "2/12 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006498901/Operations-Manager; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006498549/Operations-Manager",
+          "error": "2/14 detail pages failed: Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006498901/Operations-Manager; Full JobPosting data missing: https://jobs.aerotek.com/us/en/job/JP-006498549/Operations-Manager",
           "firm": "Aerotek",
           "route": "mac",
-          "started_at": "2026-12-31T18:56:10.641624+00:00",
-          "completed_at": "2026-12-31T18:56:16.940761+00:00"
+          "started_at": "2026-12-31T19:56:10.475379+00:00",
+          "completed_at": "2026-12-31T19:56:16.410889+00:00"
         }
       },
       "snapshot_at": "2026-12-31T06:29:17.971382+00:00",
@@ -8760,8 +8755,8 @@
           "error": "HTTP 404: https://jobs.vaco.com/home",
           "firm": "Vaco",
           "route": "mac",
-          "started_at": "2026-12-31T18:56:10.643939+00:00",
-          "completed_at": "2026-12-31T18:56:11.528976+00:00"
+          "started_at": "2026-12-31T19:56:10.476473+00:00",
+          "completed_at": "2026-12-31T19:56:10.937902+00:00"
         }
       },
       "snapshot_at": "2026-12-07T22:37:06.315642+00:00",
@@ -9068,8 +9063,8 @@
           "error": "Human security check on full detail: https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=7fjdnw91pq69jlvngz1gp518iugamw00c66623tmx447r7e3lkr3gqqpqjhpy8mo&from=COMP&id=24329054&SearchString=&StatesString=",
           "firm": "Mindlance",
           "route": "mac",
-          "started_at": "2026-12-31T18:56:11.531241+00:00",
-          "completed_at": "2026-12-31T19:01:46.387139+00:00"
+          "started_at": "2026-12-31T19:56:10.938316+00:00",
+          "completed_at": "2026-12-31T20:01:30.739677+00:00"
         }
       }
     },
@@ -9330,18 +9325,6 @@
     }
   },
   "runs": [
-    {
-      "id": "51951152446",
-      "route": "cloud",
-      "started_at": "2026-12-26T12:59:45.555218+00:00",
-      "completed_at": "2026-12-26T13:05:41.351239+00:00",
-      "trigger": "cloud_clock",
-      "firms_attempted": 19,
-      "firms_succeeded": 14,
-      "firms_failed": 5,
-      "timer_run_id": "51944485798",
-      "timer_fired_at": "2026-12-26T12:59:32.945046+00:00"
-    },
     {
       "id": "304f1611-e757-48fd-b697-ac29c120bbd0",
       "route": "mac",
@@ -11983,7 +11966,17 @@
       "firms_failed": 5,
       "timer_run_id": "53017698672",
       "timer_fired_at": "2026-12-31T19:32:59.011337+00:00"
+    },
+    {
+      "id": "79a466d4-03db-42a0-aef5-bb5e4f89ac67",
+      "route": "mac",
+      "started_at": "2026-12-31T19:56:08.537958+00:00",
+      "completed_at": "2026-12-31T20:01:30.763677+00:00",
+      "trigger": "mac_launchd",
+      "firms_attempted": 5,
+      "firms_succeeded": 0,
+      "firms_failed": 5
     }
   ],
-  "published_at": "2026-12-31T19:40:30.467782+00:00"
+  "published_at": "2026-12-31T20:01:32.193765+00:00"
 }
